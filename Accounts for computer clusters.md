@@ -1,8 +1,7 @@
 # Kestrel #
 Everyone in the lab can access Kestrel.
 
-*[Request an account with this form.](https://secureforms.boisestate.edu/coen/kestrel-cpugpu-cluster-account-request-form/) 
-
+* [Request an account with this form.](https://secureforms.boisestate.edu/coen/kestrel-cpugpu-cluster-account-request-form/) 
 * System administrator: Jason Cook <jasoncook@boisestate.edu>
 
 # R2 #

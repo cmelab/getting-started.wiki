@@ -1,0 +1,18 @@
+# Kestrel #
+Everyone in the lab can access Kestrel.
+*[Request an account with this form.](https://secureforms.boisestate.edu/coen/kestrel-cpugpu-cluster-account-request-form/)
+* System administrator: Jason Cook <jasoncook@boisestate.edu>
+
+# R2 #
+Everyone in the lab can access R2.
+* Request an account by emailing system administrators <tylerbevan@boisestate.edu> or <kellybyrne1@boisestate.edu>
+
+# XSEDE #
+Everyone in the lab can access XSEDE resources (with some caveats).
+You'll need to make an account at <https://www.xsede.org/>, which will be used to manage access to:
+* [XStream](http://xstream.stanford.edu/)
+* [Maverick](https://portal.tacc.utexas.edu/user-guides/maverick)
+
+# Blue Waters #
+Currently, only Blue Waters Fellows can access BlueWaters.
+* [Blue Waters User Portal](https://bluewaters.ncsa.illinois.edu/)

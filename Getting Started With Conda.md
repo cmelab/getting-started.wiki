@@ -4,6 +4,6 @@ Conda is an OS agnostic package manger that makes it easy to install python pack
 
 Conda also makes it easy to seamlessly switch between python2 and python3, as well have multiple versions of the same package installed. For example, you may have some project or code that expects matplotlib v1.3, and another project that expects matplotlib v2. Using a conda virtual environment will allow you to switch between the two, without having to modify your $PATH manually.
 
-TODO:Link to miniconda3 install documentation
-TODO:Link to conda virtual environment documentation/quick start guide
-TODO:Create example using one of cme lab's repositories (our mbuild example repo would be a good candidate).
+* TODO:Link to miniconda3 install documentation
+* TODO:Link to conda virtual environment documentation/quick start guide
+* TODO:Create example using one of cme lab's repositories (our mbuild example repo would be a good candidate).

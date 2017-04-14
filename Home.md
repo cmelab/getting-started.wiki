@@ -8,3 +8,4 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 
 ## People that are in the lab ##
 * Eric Jankowski
+* Mone't Alberts

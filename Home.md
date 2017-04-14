@@ -4,3 +4,4 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Accounts for computer clusters]]
 * [[Wiki Features]]
 * [[Getting Started With Conda]]
+* [[Setting up a new Chromebook]]

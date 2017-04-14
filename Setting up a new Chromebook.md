@@ -5,7 +5,8 @@ To go from opening the box to running jobs on a cluster follow these steps:
 * Once the device is turned on and open, connect to the wifi and create a user by with a gmail-account (your boisestate.edu account will work).
 
 * Enable developer mode on the Chromebook by:
-1. Boot into Recovery mode by holding down the Esc and Refresh keys (where F3 no    rmally is), then quickly pressing the power button.
+
+1. Boot into Recovery mode by holding down the Esc and Refresh keys (where F3 normally is), then quickly pressing the power button.
 
 2. Once on the Recovery screen press Ctrl+D.
 

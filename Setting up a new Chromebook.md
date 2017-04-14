@@ -13,13 +13,16 @@ To go from opening the box to running jobs on a cluster follow these steps:
 3. When the screen saying "To turn OS Verification OFF, press ENTER" press Enter.
 
 4. When you see the "OS verification is OFF" screen, press Ctrl+D.
+
 For a more in-depth guide on how to enable developer mode, see: <https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>
 
 5. You should now be able to log back in.
 
 * Install CiscoAnyConnect
 Navigate to the chrome web store and search for "Cisco AnyConnect".
+
 Follow the in-app instructions for installation. 
+
 Once installed, launch the app and click on "Add New Connection".
 Then add the server address as: "bsuvpn-oncampus.boisestate.edu" or "bsuvpn-offcampus.boisestate.edu" depending on if you're on or off campus (Here we assume you have successfully been added to the vpn, if not contact Eric for VPN access).
 The Server Address should be your Boise State account: "user@boisestate.edu", and now save changes.
@@ -48,7 +51,7 @@ for Kestrel (as an example).
 Now put in your password (no characters will show up as you type so don't be alarmed).
 It will give an RSA fingerprint and ask if you want to continue connecting. 
 
-
+# Adding a SSH key #
 To save you from having to type in your password every time you can create an SSH key:
 
 * Generate a SSH key:

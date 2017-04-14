@@ -6,10 +6,14 @@ To go from opening the box to running jobs on a cluster follow these steps:
 
 * Enable developer mode on the Chromebook by:
 1. Boot into Recovery mode by holding down the Esc and Refresh keys (where F3 no    rmally is), then quickly pressing the power button.
+
 2. Once on the Recovery screen press Ctrl+D.
+
 3. When the screen saying "To turn OS Verification OFF, press ENTER" press Enter.
+
 4. When you see the "OS verification is OFF" screen, press Ctrl+D.
 For a more in-depth guide on how to enable developer mode, see: <https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>
+
 5. You should now be able to log back in.
 
 * Install CiscoAnyConnect

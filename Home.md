@@ -12,3 +12,4 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * Kendra Noneman 
 * Mike Henry
 * Stephen Thomas
+* Mitchell Leibowitz

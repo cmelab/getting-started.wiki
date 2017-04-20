@@ -14,3 +14,4 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * Stephen Thomas
 * Mitchell Leibowitz
 * Matthew Jones
+* Bryton Anderson

@@ -5,6 +5,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Wiki Features]]
 * [[Getting Started With Conda]]
 * [[Setting up a new Chromebook]]
+* [[MD Tutorials]]
 
 ## People that are in the lab ##
 * Eric Jankowski

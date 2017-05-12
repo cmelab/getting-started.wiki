@@ -8,6 +8,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[MD Tutorials]]
 * [[Setting up a SSH key-gen]]
 * [[C Tutorial]]
+* [[HipChat]]
 
 ## People that are in the lab ##
 * Eric Jankowski

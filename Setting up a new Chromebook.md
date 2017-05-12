@@ -50,3 +50,4 @@ $ ssh user@kestrel.boisestate.edu
 for Kestrel (as an example).
 Now put in your password (no characters will show up as you type so don't be alarmed).
 It will give an RSA fingerprint and ask if you want to continue connecting.
+Once connected, you should see a terminal and can now navigate through the normal bash commands.

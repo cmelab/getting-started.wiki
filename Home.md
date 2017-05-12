@@ -6,12 +6,12 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Getting Started With Conda]]
 * [[Setting up a new Chromebook]]
 * [[MD Tutorials]]
-* [[Setting up a SSH key-gen]]
+* [[Setting up a SSH key]]
 * [[C Tutorial]]
 * [[HipChat]]
 * [[Jupyter Notebooks]]
 
-## People that are in the lab ##
+## People who are in the lab ##
 * Eric Jankowski
 * Mone't Alberts
 * Kendra Noneman 

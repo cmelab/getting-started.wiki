@@ -12,7 +12,7 @@ To go from opening the box to running jobs on a cluster follow these steps:
 
 3. When the screen saying "To turn OS Verification OFF, press ENTER" press Enter.
 
-4. When you see the "OS verification is OFF" screen, press Ctrl+D.
+4. When you see the "OS verification is OFF" screen, press Ctrl+D (This will need to be done every time the computer is restarted).
 
 For a more in-depth guide on how to enable developer mode, see: <https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>
 

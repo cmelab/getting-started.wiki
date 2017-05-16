@@ -116,4 +116,25 @@ sudo usermod -aG sudo username
 ```
 Now we can log out and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 
 
+Now that we are logged in as our new user, the first step is to connect to wifi. If you are a Boise State student, you can use the settings below:
 ![Wifi Settings](http://i.imgur.com/81xDgWU.png)
+
+Now that we have connected to the internet, lets update our system. Hit ```Ctrl-Alt-T``` to open up a terminal and type
+
+```
+sudo apt update
+sudo apt dist-upgrade
+```
+Then hit ```Y``` to continue.
+
+We now need to install some software that we will need for other packages:
+
+NOTE:Keep adding to this list
+```
+sudo apt install build-essential cmake git ssh
+```
+
+TODO:
+
+VMD
+Conda?

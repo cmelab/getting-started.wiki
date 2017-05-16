@@ -91,4 +91,29 @@ and see if this resolves the issue.
 
 ## GalliumOS ##
 
+Installing GalliumOS will be covered in another tutorial.
+
+This guide will detail the steps required to take a Chromebook with a fresh installation of GalliumOS and turn it into science doing device!
+
+First, log into the cme-lab account:
+```
+username: cme-lab
+password: planetexpress
+```
+
+Then hit ```Ctrl-Alt-t``` to open a new terminal.
+Then type
+```
+sudo adduser username
+```
+With ```username``` the username you wish to use. We recommend something like the first letter of your first name followed by your last name. You will then be prompted to create a password and user information. You may leave the information fields blank, see example below:
+![New User Example](http://i.imgur.com/bXRYtgj.png)  
+
+We now need to add the new user to the ```sudo``` group (super user do) so we can temporally use root permissions to make changes to our laptop.
+
+```
+sudo usermod -aG sudo username
+```
+Now we can log out and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 
+
 ![Wifi Settings](http://i.imgur.com/81xDgWU.png)

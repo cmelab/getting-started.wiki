@@ -88,3 +88,7 @@ Note: I (Evan) had issues when trying to use Cisco AnyConnect within the Linux e
 $ sudo apt-get install network-manager-openconnect
 ```
 and see if this resolves the issue.
+
+## GalliumOS ##
+
+![Wifi Settings](http://i.imgur.com/81xDgWU.png)

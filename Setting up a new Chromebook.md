@@ -201,6 +201,7 @@ Now we need to setup the VPN:
 2. Select edit connections
 3. Then select "Add"
 4. From the drop down list select the CiscoAnyconnect compatible option
+(If the option does not exist, try and run `sudo service network-manager restart` in a terminal)
 5. Name the connection "BSU On Campus"
 6. On the gateway field enter: `bsuvpn-oncampus.boisestate.edu`
 7. Click "Save"

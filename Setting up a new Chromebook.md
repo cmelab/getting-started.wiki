@@ -135,8 +135,9 @@ We now need to install some software that we will need for other packages:
 
 NOTE:Keep adding to this list
 ```
-sudo apt install build-essential cmake git ssh vim
+sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome
 ```
+
 
 Now we will install VMD which will be used to visualize simulation trajectories.
 
@@ -170,6 +171,35 @@ make install
 ```
 
 Now we have a functioning VMD + gsd reader installation.
+
+We should also setup an ssh key so that we can use it later to log onto clusters and use `git` without having to type in a username and password, just hit enter to accept defaults:
+
+```
+ssh-keygen 
+# Generating public/private rsa key pair.
+# Enter file in which to save the key (/home/mhenry/.ssh/id_rsa): 
+# Enter passphrase (empty for no passphrase): 
+# Enter same passphrase again: 
+# Your identification has been saved in /home/mhenry/.ssh/id_rsa.
+# Your public key has been saved in /home/mhenry/.ssh/id_rsa.pub.
+```
+Now we need to setup the VPN:
+
+1. Click on the bottom right WiFi glyph
+2. Select edit connections
+3. Then select "Add"
+4. From the drop down list select the CiscoAnyconnect compatible option
+5. Name the connection "BSU On Campus"
+6. On the gateway field enter: `bsuvpn-oncampus.boisestate.edu`
+7. Click "Save"
+8. Select "Add"
+9. From the drop down list select the CiscoAnyconnect compatible option
+10. Name the connection "BSU Off Campus"
+11. On the gateway field enter: `bsuvpn-offcampus.boisestate.edu`
+12. Click "Save"
+
+Now to connect to the VPN
+
 TODO:
 
 * Test if gsd plugin works for other users

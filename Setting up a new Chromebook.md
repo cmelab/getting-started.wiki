@@ -89,9 +89,11 @@ $ sudo apt-get install network-manager-openconnect
 ```
 and see if this resolves the issue.
 
-## GalliumOS ##
+# GalliumOS #
 
 Installing GalliumOS will be covered in another tutorial.
+
+## Create User Account ##
 
 This guide will detail the steps required to take a Chromebook with a fresh installation of GalliumOS and turn it into science doing device!
 
@@ -116,12 +118,17 @@ sudo usermod -aG sudo username
 ```
 Now we can log out and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 
 
+## Connect to WiFi ##
+
 Now that we are logged in as our new user, the first step is to connect to wifi. If you are a Boise State student, you can use the settings below:
 
 ![Wifi Settings](http://i.imgur.com/81xDgWU.png)
 
 
 If you just needed to set up a new user account on a chromebook that has already been setup, you are done! If you are using a "fresh" chromebook, keep reading.
+
+## New System Configuration ##
+### Update System ###
 
 Now that we have connected to the internet, lets update our system. Hit ```Ctrl-Alt-T``` to open up a terminal and type
 
@@ -130,6 +137,8 @@ sudo apt update
 sudo apt dist-upgrade
 ```
 Then hit ```Y``` to continue.
+
+### Install Essential Software ###
 
 We now need to install some software that we will need for other packages:
 
@@ -183,6 +192,9 @@ ssh-keygen
 # Your identification has been saved in /home/mhenry/.ssh/id_rsa.
 # Your public key has been saved in /home/mhenry/.ssh/id_rsa.pub.
 ```
+
+### Setup VPN ###
+
 Now we need to setup the VPN:
 
 1. Click on the bottom right WiFi glyph
@@ -198,10 +210,11 @@ Now we need to setup the VPN:
 11. On the gateway field enter: `bsuvpn-offcampus.boisestate.edu`
 12. Click "Save"
 
-Now to connect to the VPN
+Now to connect to the VPN, select the WiFi glyph in the bottom right, hover over "VPN Connections" and select the appropriate connection (`on` or `off` campus, ie, if on `eduroam` select on campus). Then enter in your boisestate username and password and click "Login". You will need to be connected to the VPN to access BSU computational resources.
+
+### Install Dot Files ###
 
 TODO:
 
 * Test if gsd plugin works for other users
 * Maybe change order to install default rc files? I can put them into /etc/skel/
-* Conda?

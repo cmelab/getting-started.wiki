@@ -117,7 +117,11 @@ sudo usermod -aG sudo username
 Now we can log out and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 
 
 Now that we are logged in as our new user, the first step is to connect to wifi. If you are a Boise State student, you can use the settings below:
+
 ![Wifi Settings](http://i.imgur.com/81xDgWU.png)
+
+
+If you just needed to set up a new user account on a chromebook that has already been setup, you are done! If you are using a "fresh" chromebook, keep reading.
 
 Now that we have connected to the internet, lets update our system. Hit ```Ctrl-Alt-T``` to open up a terminal and type
 
@@ -131,10 +135,43 @@ We now need to install some software that we will need for other packages:
 
 NOTE:Keep adding to this list
 ```
-sudo apt install build-essential cmake git ssh
+sudo apt install build-essential cmake git ssh vim
 ```
 
+Now we will install VMD which will be used to visualize simulation trajectories.
+
+Use this link to download VMD:
+
+[VMD Install](https://drive.google.com/file/d/0BwrDd9rKbqideno1V0tMTFg1bmM/view?usp=sharing)
+
+Now we can extract and install VMD:
+
+```
+#cd to download location
+cd ~/Downloads/
+tar -xf vmd-1.9.3.bin.LINUXAMD64-CUDA8-OptiX4-OSPRay111p1.opengl.tar.gz 
+cd vmd-1.9.3/
+./configure
+cd src/
+sudo make install
+```
+Now in order to read `gsd` files, we need to install a `gsd` plugin for VMD:
+
+```
+#Let's make a projects folder to keep source code organized  
+cd ~
+mkdr Projects
+cd Projects/
+git clone https://bitbucket.org/azpanag/gsd-vmd.git
+cd gsd-vmd/
+mkdir build && cd build
+cmake ..
+make install 
+```
+
+Now we have a functioning VMD + gsd reader installation.
 TODO:
 
-VMD
-Conda?
+* Test if gsd plugin works for other users
+* Maybe change order to install default rc files? I can put them into /etc/skel/
+* Conda?

@@ -215,6 +215,16 @@ Now to connect to the VPN, select the WiFi glyph in the bottom right, hover over
 
 ### Install Dot Files ###
 
+Clone this repo: 
+```
+git clone git@bitbucket.org:cmelab/getting-started.git
+# If this command fails, check out this tutorial to add your ssh key to bitbucket
+cd getting-started/config_files/
+make
+```
+This should copy over all of the dot files to give you some sane defaults. 
+
+
 TODO:
 
 * Test if gsd plugin works for other users

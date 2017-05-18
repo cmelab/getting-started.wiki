@@ -222,7 +222,24 @@ git clone git@bitbucket.org:cmelab/getting-started.git
 cd getting-started/config_files/
 make
 ```
-This should copy over all of the dot files to give you some sane defaults. 
+This should copy over all of the dot files to give you some sane defaults. Feel free to play around and customize the dot files. You may have to change some terminal settings since the default terminal doesn't work well with the vim color scheme.
+
+### Install Conda ###
+
+NOTE: We might move this section out if the `conda` installs take up too much room.
+
+```
+cd ~/Downloads/
+wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+```
+1. Then hit `enter` to view the license agreement.
+2. Hit `q` to skip reading the license agreement (tldr; BSD 3 clause, crypto might have export restrictions)
+3. Type `yes`
+4. Hit `enter`to install conda in default location
+5. Type `yes` to prepend your path with the conda install location
+
+Now that `conda` is installed type `source ~/.bashrc` to start using conda. New terminal windows you open will already have `conda` in your path. To verify that the install worked, see if the output of `which python` looks something like `/home/username/miniconda3/bin/python` 
 
 
 TODO:

@@ -144,7 +144,7 @@ We now need to install some software that we will need for other packages:
 
 NOTE:Keep adding to this list
 ```
-sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome
+sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome zlib1g-dev
 ```
 
 

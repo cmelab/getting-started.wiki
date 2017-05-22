@@ -1,84 +1,90 @@
-1) Battery may be uncharged. Plug in the chromebook and turn it on to check it works
+#Check the Chromebook Works Correctly#
 
-1) Wifi
+1. Initially, the battery may be uncharged. Plug it in, boot it up and check that everything powers up correctly. You do not need to set up wifi or create an account here - if everything looks like it's working, then simply power down and move on to the next stage.
 
-1) Accept the TOC
+#Activate Developer Mode#
 
-1) Sign in using BSU credentials
+1. Follow the instructions to activate Developer Mode on your Chromebook ***LINK***.
 
-1) Pick a picture of the doggo
+#Check Developer Mode Works#
 
-1) Follow instructions for Dev Mode
+1. You will now need to create your account. Set up the wifi using Eduroam ***LINK***.
 
-1) After booting in (Can we skip the first lot of wifi/acccount login etc?
+1. From the ChromeOS desktop, press Ctrl-Alt-T to open a terminal. This will not work if developer mode has not been activated on the device.
 
-Check Dev Mode Works
+1. From the terminal, type `shell` *IMAGE*
 
-1) Ctrl-Alt-T to open terminal
+1. We will now download and install the ChromeOS Firmware Utility Script, which will be used to complete the rest of the set up. This can be found by following the instructions at [https://mrchromebox.tech/static/fwscript.html](https://mrchromebox.tech/static/fwscript.html). The command to download and install the script to be typed into the terminal is `cd; curl -LO https://mrchromebox.tech/firmware-util.sh && sudo bash firmware-util.sh`.
 
-1) Type shell
+EDITOR'S NOTE: The above command effectively downloads a random script from somewhere online and runs it as a superuser. While the above command is safe to run, be EXTREMELY careful and never run random scripts as a superuser without thoroughly checking what it does first! Malicious code can easily brick your device or completely compromise your security - both of these are very bad.
 
-1) Use command at https://mrchromebox.tech/static/fwscript.html to check that Fw WP (Firmware write protect) is set to ENABLED (red). This means Dev mode worked
+1. The above command will download and run the firmware utility script. Check that the Fw WP line (firmware write protection) is set to ENABLED (red) ***IMAGE***.
 
-1) Hit P to power down the chromebook
+1. In order to install the Linux distribution, we need to disable the firmware write protection, which requires the removal of two screws from the motherboard. Before reaching for your screwdriver (a 2mm Phillips screwdriver should be perfect),  make sure everything is powered down and unplugged. Typing `P` and pressing `Enter` from the firmware utility script should power down the Chromebook.
 
-Remove Write Protect Screws
+#Remove Write Protect Screws#
 
-1) Remove the 10 back-plate screws, and keep them safely. The two at the top are longer than the other 8, which are identical. (image)
+1. Turn the Chromebook over and remove the 10 back-plate screws highlighted in the ***IMAGE***, putting them safely to one side. The two at the top are longer than the other 8, which are identical.
 
-1) Carefully remove the back plate
+1. Carefully remove the backplate, which is now held down by a pair of plastic tabs along the side. They are pretty resilient, but be careful not to pull too hard and snap them. Starting at the top and sliding a fingernail along the side, gently prying upwards should be sufficient to remove the backplate.
 
-1) Remove the two write protect screws (image)
+1. Carefully remove the two silver write protect screws, highlighted in the ***IMAGE*** from the motherboard. These can be pretty tight, and it is recommended to brace the PCB using your other hand if you need to press down hard on the motherboard to prevent the screwdriver slipping. The write protect screws are no longer required, so store them with the rest of the lab's screw collection.
 
-1) Replace the backplate and carefully tighten the screws in an alternating star pattern to ensure even pressure on the bodyplate
+1. Replace the backplate and carefully tighten the screws in an alternating star pattern to ensure even pressure on the Chromebook's body. In true Haynes Manual style: reassembly is the opposite of disassembly! (That might just be a British thing...)
 
-1) Plug in and turn on the chromebook and use the same command as before to check that now the Fw WP is set to Disabled (white)
+1. Plug in and turn on the Chromebook, and use the firmware utility script as before to check that the Fw WP is now set to Disabled (white) ***IMAGE***
 
-Install New Firmware
+#Install New Firmware#
 
-1) In the utility type 1 and Return
+We will now install the new Firmware that permits an alternative operating system to be installed on the Chromebook.
 
-1) Type N and Return to always boot from the internal storage unless selected
+1. Using the ChromeOS Firmware Utility Script (see above if you've forgotten how to access it), type `1` and `Enter` ***IMAGE***
 
-1) Press Enter after completion
+1. Type `N` and `Enter` to default boot from the internal storage.
 
-1) Hit 6, y, Enter to remove the ChromeOS bitmaps that show on boot
+1. After it has completed, press `Enter` again to return to the main menu.
 
-1) After completion, hit enter to return to the main menu
+1. Hit `6`, `y`, and `Enter` to remove the ChromeOS bitmaps that show on boot.
 
-1) Hit 4, Enter, 1, Enter to set the boot options to Short boot delay
+1. After it has completed, press `Enter` again to return to the main menu.
 
-Create Bootable USB
+1. Finally, hit `4`, `Enter`, `1`, `Enter` to set the boot options to short boot delay.
 
-1) https://galliumos.org/releases/2.1/TORRENTS/galliumos-braswell-2.1.iso.torrent
+#Create Bootable GalliumOS USB#
 
-1) https://wiki.galliumos.org/Installing/Creating_Bootable_USB
+It is extremely likely that we will have the bootable USB flash drive that you need kicking around the lab somewhere, so ask first!
 
-Installing GalliumOS
+In the event that nobody has one, download the ISO from [https://galliumos.org/releases/2.1/TORRENTS/galliumos-braswell-2.1.iso.torrent](https://galliumos.org/releases/2.1/TORRENTS/galliumos-braswell-2.1.iso.torrent), and use the excellent guide on the Gallium wiki at [https://wiki.galliumos.org/Installing/Creating_Bootable_USB](https://wiki.galliumos.org/Installing/Creating_Bootable_USB) to create the boot disk.
 
-1) Plug in the bootable USB and reboot the chromebook (Shift-R, Enter in the utility script)
+#Installing GalliumOS#
 
-1) Select the USB device from the menu that appears on boot (image)
+1. Plug in the GalliumOS bootable USB drive and reboot the Chromebook (If you still have the utility script open, you can do this by typing `Shift-R`, `Enter`).
 
-1) The first option on the Grub Menu will take you to the live Linux environment to install the operating system. Either select it or wait for it to timeout and boot.
+1. You will be prompted to hit `Esc` to open the boot menu - do this when prompted, and select the USB device from the menu that appears. ***IMAGE***
 
-1) Set up the wifi as previously by selecting the wifi icon in the bottom right of the screen. This will allow updates to be downloaded and installed.
+1. The first option on the resulting menu will take you to the live Linux environment to install the operating system. Select it, or wait for the menu to timeout.
 
-1) Double click the "Install Gallium" icon in the top left of the desktop
+1. After booting into the Gallium live environment, set up the wifi (using the same eduroam settings as before) by selecting the network icon in the bottom right of the screen ***IMAGE***. This will allow updates to be downloaded and installed.
 
-1) Select English and check both boxes on the next page to ensure that updates will be downloaded and third-party software can be installed.
+1. When the internet connection has been set up, double click the "Install Gallium" icon in the top left of the desktop environment.
 
-1) Erase the disk and install Gallium (default), and select "Install Now".
+1. Select English as the install language and check both boxes on the next page to ensure that updates will be downloaded and third-party software can be installed ***IMAGE***.
 
-1) Check that the disk is correct (image) and hit continue
+1. Erase the disk and install Gallium (default), and select "Install Now".
 
-1) Select the right timezone, and the English US keyboard layout
+1. Check that the disk is correct (i.e. not the bootable USB) by comparing it to the following ***IMAGE***, and then hit "Continue".
 
-1) On the "Who are you?" screen, type the following options: (image)
+1. Select the right timezone (see if you can hit Boise without zooming in for extra points), and the English US keyboard layout.
+
+1. You will now be prompted to create a GalliumOS account. On the "Who are you?" screen, type in the following, using ***IMAGE*** as a template
 * cme-lab
 * Get a Futurama character name from Mike
 * Password: planetexpress
-Make sure the "Require my password to log in" is checked, but not "log in automatically" or "encrypt my home folder"
-Press continue
+Make sure the "Require my password to log in" is checked, but not "log in automatically" or "encrypt my home folder".
+Then press "Continue".
 
-1) The installation will now take place. Go get a coffee or something. When it is done, press Restart Now. You will be asked to remove the installation medium and press enter.
+1. The installation will now take place. It will take a few minutes, so feel free to grab a coffee or something. When it is done, press "Restart Now". During the GalliumOS splash screen, you will be asked to "Remove the installation medium and press Enter".
+
+1. After boot, you will be faced with the GalliumOS user log-on screen. 
+
+Congratulations! Your Chromebook is now ready to use. Continue to the next section to set up your own account to fully get set up.

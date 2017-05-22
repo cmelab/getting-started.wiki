@@ -8,19 +8,23 @@
 
 ##Check Developer Mode Works##
 
+EDITOR'S NOTE: In this section, you will use a command that effectively downloads a random script from somewhere online and runs it as a superuser. While the command in this guide is safe to run, be EXTREMELY careful and never run random scripts as a superuser without thoroughly checking what it does first. Malicious code can easily brick your device or completely compromise your security - both of these are very bad.
+
 1. You will now need to create your account. Set up the wifi using Eduroam ***LINK***.
 
 1. From the ChromeOS desktop, press Ctrl-Alt-T to open a terminal. This will not work if developer mode has not been activated on the device.
 
 1. From the terminal, type `shell` and hit `enter`.
 
-1. We will now download and install the ChromeOS Firmware Utility Script, which will be used to complete the rest of the set up. This can be found by following the instructions at [https://mrchromebox.tech/static/fwscript.html](https://mrchromebox.tech/static/fwscript.html). The command to download and install the script to be typed into the terminal is `cd; curl -LO https://mrchromebox.tech/firmware-util.sh && sudo bash firmware-util.sh`.
+1. We will now download and install the ChromeOS Firmware Utility Script, which will be used to complete the rest of the set up. The command to download and install the script to be typed into the terminal is `cd; curl -LO https://mrchromebox.tech/firmware-util.sh && sudo bash firmware-util.sh` ([Source](https://mrchromebox.tech/static/fwscript.html)).
 
-EDITOR'S NOTE: The above command effectively downloads a random script from somewhere online and runs it as a superuser. While the above command is safe to run, be EXTREMELY careful and never run random scripts as a superuser without thoroughly checking what it does first! Malicious code can easily brick your device or completely compromise your security - both of these are very bad.
+    ![fwwpOn](http://i.imgur.com/5q3yDd8.png)
 
-1. The above command will download and run the firmware utility script. Check that the Fw WP line (firmware write protection) is set to ENABLED (red) ***IMAGE***.
+1. The above command will download and run the firmware utility script. Check that the Fw WP line (firmware write protection) is set to ENABLED (red) as in the image below.
 
-1. In order to install the Linux distribution, we need to disable the firmware write protection, which requires the removal of two screws from the motherboard. Before reaching for your screwdriver (a 2mm Phillips screwdriver should be perfect),  make sure everything is powered down and unplugged. Typing `P` from the firmware utility script should power down the Chromebook.
+    ![fwwpOn](http://i.imgur.com/rp6vf8z.png)
+
+1. In order to install the Linux distribution, we need to disable the firmware write protection, which requires the removal of two screws from the motherboard. Before reaching for your screwdriver (a 2mm Phillips screwdriver should be perfect),  make sure everything is powered down and unplugged. Typing `Shift-P`, `Enter` from the firmware utility script should power down the Chromebook.
 
 ##Remove Write Protect Screws##
 
@@ -34,25 +38,31 @@ EDITOR'S NOTE: The above command effectively downloads a random script from some
 
     ![screws2](http://i.imgur.com/rYh0tnU.png)
 
-1. Replace the backplate and carefully tighten the screws in an alternating star pattern to ensure even pressure on the Chromebook's body. In true Haynes Manual style: reassembly is the opposite of disassembly! (That might just be a British thing...)
+1. Replace the backplate and carefully tighten the screws in an alternating star pattern to ensure even pressure on the Chromebook's body. In true Haynes Manual style: reassembly is the opposite of disassembly! (That might just be a British thing...). Note that all screws should be perfectly flush with the backplate. If they are not - double check that the backplate is fully clipped down along all edges! Otherwise, the bottom of the Chromebook will become unstable and rock around as you type.
 
-1. Plug in and turn on the Chromebook, and use the firmware utility script as before to check that the Fw WP is now set to Disabled (white) ***IMAGE***
+1. Plug in and turn on the Chromebook, and use the firmware utility script as before to check that the Fw WP is now set to Disabled (white).
+
+    ![fwwpOff](http://i.imgur.com/PMBw0n5.png)
 
 ##Install New Firmware##
 
 We will now install the new Firmware that permits an alternative operating system to be installed on the Chromebook.
 
-1. Using the ChromeOS Firmware Utility Script (see above if you've forgotten how to access it), type `1` and `Enter` ***IMAGE***
+1. Using the ChromeOS Firmware Utility Script (see above if you've forgotten how to access it), type `1`, `Enter`, `Shift-N`, `Enter` to default boot from the internal storage.
 
-1. Type `N` and `Enter` to default boot from the internal storage.
+    ![firmware1](http://i.imgur.com/BOetEpf.png)
 
 1. After it has completed, press `Enter` again to return to the main menu.
 
 1. Hit `6`, `y`, and `Enter` to remove the ChromeOS bitmaps that show on boot.
 
+    ![firmware2](http://i.imgur.com/79rQAzW.png)
+
 1. After it has completed, press `Enter` again to return to the main menu.
 
 1. Finally, hit `4`, `Enter`, `1`, `Enter` to set the boot options to short boot delay.
+
+    ![firmware3](http://i.imgur.com/NWzMsVA.png)
 
 ##Create Bootable GalliumOS USB##
 

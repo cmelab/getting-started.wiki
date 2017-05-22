@@ -63,6 +63,7 @@ In the event that nobody has one, download the ISO from [https://galliumos.org/r
 1. Plug in the GalliumOS bootable USB drive and reboot the Chromebook (If you still have the utility script open, you can do this by typing `Shift-R`, `Enter`).
 
 1. You will be prompted to hit `Esc` to open the boot menu - do this when prompted, and select the USB device from the menu that appears (in the following image, the bootable USB was option 2).
+
 \\
 \\
 ![bootMenu](http://i.imgur.com/5RsoXOY.png)  

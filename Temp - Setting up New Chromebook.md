@@ -25,12 +25,14 @@ EDITOR'S NOTE: The above command effectively downloads a random script from some
 ##Remove Write Protect Screws##
 
 1. Turn the Chromebook over and remove the 10 back-plate screws highlighted in the following image, putting them safely to one side. The two at the top (highlighted in blue) are longer than the other 8 (highlighted in red), which are identical.
-![screws1](http://i.imgur.com/JJho8HN.png)
+
+    ![screws1](http://i.imgur.com/JJho8HN.png)
 
 1. Carefully remove the backplate, which is now held down by a pair of plastic tabs along the side. They are pretty resilient, but be careful not to pull too hard and snap them. Starting at the top and sliding a fingernail along the side, gently prying upwards should be sufficient to remove the backplate.
 
 1. Carefully remove the two silver write protect screws (highlighted in the following image in red) from the motherboard. These can be pretty tight, and it is recommended to brace the PCB using your other hand if you need to press down hard on the motherboard to prevent the screwdriver slipping. The write protect screws are no longer required, so store them with the rest of the lab's screw collection.
-![screws2](http://i.imgur.com/rYh0tnU.png)
+
+    ![screws2](http://i.imgur.com/rYh0tnU.png)
 
 1. Replace the backplate and carefully tighten the screws in an alternating star pattern to ensure even pressure on the Chromebook's body. In true Haynes Manual style: reassembly is the opposite of disassembly! (That might just be a British thing...)
 
@@ -67,26 +69,32 @@ In the event that nobody has one, download the ISO from [https://galliumos.org/r
     ![bootMenu](http://i.imgur.com/5RsoXOY.png)  
 
 1. The first option on the resulting menu will take you to the live Linux environment to install the operating system. Select it, or wait for the menu to timeout.
-![grub](http://i.imgur.com/IeRmKBC.png)  
+
+    ![grub](http://i.imgur.com/IeRmKBC.png)  
 
 1. After booting into the Gallium live environment, set up the wifi (using the same eduroam settings as before) by selecting the network icon in the bottom right of the screen. This will allow updates to be downloaded and installed.
-![wifiSetupGalium](http://i.imgur.com/qt7gxr1.png)  
+
+    ![wifiSetupGalium](http://i.imgur.com/qt7gxr1.png)  
 
 1. When the internet connection has been set up, double click the "Install Gallium" icon in the top left of the desktop environment.
 
 1. Select English as the install language and check both boxes on the next page to ensure that updates will be downloaded and third-party software can be installed.
-![install1](http://i.imgur.com/7SDstd6.png)
+
+    ![install1](http://i.imgur.com/7SDstd6.png)
 
 1. Erase the disk and install Gallium (default), and select "Install Now".
-![install2](http://i.imgur.com/ZIw5Ofh.png)
+
+    ![install2](http://i.imgur.com/ZIw5Ofh.png)
 
 1. Check that the disk is correct (i.e. not the bootable USB) by comparing it to the following image, and then hit "Continue".
-![install3](http://i.imgur.com/iMLAZri.png)
+
+    ![install3](http://i.imgur.com/iMLAZri.png)
 
 1. Select the right timezone (see if you can hit Boise without zooming in for extra points), and the English US keyboard layout.
 
 1. You will now be prompted to create a GalliumOS account. On the "Who are you?" screen, type in the following, using the following image as a template (for the computer name, please ask Mike to assign your machine a name - he is the custodian of our Futurama namespace!):
-![install4](http://i.imgur.com/QDWI7eu.png)
+
+    ![install4](http://i.imgur.com/QDWI7eu.png)
 
 1. Make sure the "Require my password to log in" is checked, but not "log in automatically" or "encrypt my home folder".
 Then press "Continue".

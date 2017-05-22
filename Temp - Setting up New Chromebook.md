@@ -20,7 +20,7 @@ EDITOR'S NOTE: The above command effectively downloads a random script from some
 
 1. The above command will download and run the firmware utility script. Check that the Fw WP line (firmware write protection) is set to ENABLED (red) ***IMAGE***.
 
-1. In order to install the Linux distribution, we need to disable the firmware write protection, which requires the removal of two screws from the motherboard. Before reaching for your screwdriver (a 2mm Phillips screwdriver should be perfect),  make sure everything is powered down and unplugged. Typing `P` and pressing `Enter` from the firmware utility script should power down the Chromebook.
+1. In order to install the Linux distribution, we need to disable the firmware write protection, which requires the removal of two screws from the motherboard. Before reaching for your screwdriver (a 2mm Phillips screwdriver should be perfect),  make sure everything is powered down and unplugged. Typing `P` from the firmware utility script should power down the Chromebook.
 
 ##Remove Write Protect Screws##
 

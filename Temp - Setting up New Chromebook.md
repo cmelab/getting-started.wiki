@@ -1,18 +1,18 @@
-#Check the Chromebook Works Correctly#
+##Check the Chromebook Works Correctly##
 
 1. Initially, the battery may be uncharged. Plug it in, boot it up and check that everything powers up correctly. You do not need to set up wifi or create an account here - if everything looks like it's working, then simply power down and move on to the next stage.
 
-#Activate Developer Mode#
+##Activate Developer Mode##
 
 1. Follow the instructions to activate Developer Mode on your Chromebook ***LINK***.
 
-#Check Developer Mode Works#
+##Check Developer Mode Works##
 
 1. You will now need to create your account. Set up the wifi using Eduroam ***LINK***.
 
 1. From the ChromeOS desktop, press Ctrl-Alt-T to open a terminal. This will not work if developer mode has not been activated on the device.
 
-1. From the terminal, type `shell` *IMAGE*
+1. From the terminal, type `shell` and hit `enter`.
 
 1. We will now download and install the ChromeOS Firmware Utility Script, which will be used to complete the rest of the set up. This can be found by following the instructions at [https://mrchromebox.tech/static/fwscript.html](https://mrchromebox.tech/static/fwscript.html). The command to download and install the script to be typed into the terminal is `cd; curl -LO https://mrchromebox.tech/firmware-util.sh && sudo bash firmware-util.sh`.
 
@@ -22,7 +22,7 @@ EDITOR'S NOTE: The above command effectively downloads a random script from some
 
 1. In order to install the Linux distribution, we need to disable the firmware write protection, which requires the removal of two screws from the motherboard. Before reaching for your screwdriver (a 2mm Phillips screwdriver should be perfect),  make sure everything is powered down and unplugged. Typing `P` and pressing `Enter` from the firmware utility script should power down the Chromebook.
 
-#Remove Write Protect Screws#
+##Remove Write Protect Screws##
 
 1. Turn the Chromebook over and remove the 10 back-plate screws highlighted in the ***IMAGE***, putting them safely to one side. The two at the top are longer than the other 8, which are identical.
 
@@ -34,7 +34,7 @@ EDITOR'S NOTE: The above command effectively downloads a random script from some
 
 1. Plug in and turn on the Chromebook, and use the firmware utility script as before to check that the Fw WP is now set to Disabled (white) ***IMAGE***
 
-#Install New Firmware#
+##Install New Firmware##
 
 We will now install the new Firmware that permits an alternative operating system to be installed on the Chromebook.
 
@@ -50,13 +50,13 @@ We will now install the new Firmware that permits an alternative operating syste
 
 1. Finally, hit `4`, `Enter`, `1`, `Enter` to set the boot options to short boot delay.
 
-#Create Bootable GalliumOS USB#
+##Create Bootable GalliumOS USB##
 
 It is extremely likely that we will have the bootable USB flash drive that you need kicking around the lab somewhere, so ask first!
 
 In the event that nobody has one, download the ISO from [https://galliumos.org/releases/2.1/TORRENTS/galliumos-braswell-2.1.iso.torrent](https://galliumos.org/releases/2.1/TORRENTS/galliumos-braswell-2.1.iso.torrent), and use the excellent guide on the Gallium wiki at [https://wiki.galliumos.org/Installing/Creating_Bootable_USB](https://wiki.galliumos.org/Installing/Creating_Bootable_USB) to create the boot disk.
 
-#Installing GalliumOS#
+##Installing GalliumOS##
 
 1. Plug in the GalliumOS bootable USB drive and reboot the Chromebook (If you still have the utility script open, you can do this by typing `Shift-R`, `Enter`).
 
@@ -64,23 +64,26 @@ In the event that nobody has one, download the ISO from [https://galliumos.org/r
 
 1. The first option on the resulting menu will take you to the live Linux environment to install the operating system. Select it, or wait for the menu to timeout.
 
-1. After booting into the Gallium live environment, set up the wifi (using the same eduroam settings as before) by selecting the network icon in the bottom right of the screen ***IMAGE***. This will allow updates to be downloaded and installed.
+1. After booting into the Gallium live environment, set up the wifi (using the same eduroam settings as before) by selecting the network icon in the bottom right of the screen. This will allow updates to be downloaded and installed.
+![wifiSetupGalium](http://i.imgur.com/NACO5nE.png)  
 
 1. When the internet connection has been set up, double click the "Install Gallium" icon in the top left of the desktop environment.
 
-1. Select English as the install language and check both boxes on the next page to ensure that updates will be downloaded and third-party software can be installed ***IMAGE***.
+1. Select English as the install language and check both boxes on the next page to ensure that updates will be downloaded and third-party software can be installed.
+![install1](http://i.imgur.com/Pu8ev4V.png)
 
 1. Erase the disk and install Gallium (default), and select "Install Now".
+![install2](http://i.imgur.com/lbsNg1c.png)
 
-1. Check that the disk is correct (i.e. not the bootable USB) by comparing it to the following ***IMAGE***, and then hit "Continue".
+1. Check that the disk is correct (i.e. not the bootable USB) by comparing it to the following image, and then hit "Continue".
+![install3](http://i.imgur.com/zWO8i4J.png)
 
 1. Select the right timezone (see if you can hit Boise without zooming in for extra points), and the English US keyboard layout.
 
-1. You will now be prompted to create a GalliumOS account. On the "Who are you?" screen, type in the following, using ***IMAGE*** as a template
-* cme-lab
-* Get a Futurama character name from Mike
-* Password: planetexpress
-Make sure the "Require my password to log in" is checked, but not "log in automatically" or "encrypt my home folder".
+1. You will now be prompted to create a GalliumOS account. On the "Who are you?" screen, type in the following, using the following image as a template (for the computer name, please ask Mike to assign your machine a name - he is the custodian of our Futurama namespace!):
+![install4](http://i.imgur.com/QDWI7eu.png)
+
+1. Make sure the "Require my password to log in" is checked, but not "log in automatically" or "encrypt my home folder".
 Then press "Continue".
 
 1. The installation will now take place. It will take a few minutes, so feel free to grab a coffee or something. When it is done, press "Restart Now". During the GalliumOS splash screen, you will be asked to "Remove the installation medium and press Enter".

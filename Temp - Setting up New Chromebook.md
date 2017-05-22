@@ -25,7 +25,7 @@ EDITOR'S NOTE: The above command effectively downloads a random script from some
 ##Remove Write Protect Screws##
 
 1. Turn the Chromebook over and remove the 10 back-plate screws highlighted in the following image, putting them safely to one side. The two at the top (highlighted in blue) are longer than the other 8 (highlighted in red), which are identical.
-![screws1](http://i.imgur.com/JJho8HN.png)
+![screws1](http://i.imgur.com/JJho8HN.png | width=60)
 
 1. Carefully remove the backplate, which is now held down by a pair of plastic tabs along the side. They are pretty resilient, but be careful not to pull too hard and snap them. Starting at the top and sliding a fingernail along the side, gently prying upwards should be sufficient to remove the backplate.
 

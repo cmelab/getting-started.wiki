@@ -25,7 +25,7 @@ EDITOR'S NOTE: The above command effectively downloads a random script from some
 ##Remove Write Protect Screws##
 
 1. Turn the Chromebook over and remove the 10 back-plate screws highlighted in the following image, putting them safely to one side. The two at the top (highlighted in blue) are longer than the other 8 (highlighted in red), which are identical.
-![screws1](http://i.imgur.com/JJho8HN.png | width=60)
+![screws1](http://i.imgur.com/JJho8HN.png)
 
 1. Carefully remove the backplate, which is now held down by a pair of plastic tabs along the side. They are pretty resilient, but be careful not to pull too hard and snap them. Starting at the top and sliding a fingernail along the side, gently prying upwards should be sufficient to remove the backplate.
 
@@ -63,7 +63,7 @@ In the event that nobody has one, download the ISO from [https://galliumos.org/r
 1. Plug in the GalliumOS bootable USB drive and reboot the Chromebook (If you still have the utility script open, you can do this by typing `Shift-R`, `Enter`).
 
 1. You will be prompted to hit `Esc` to open the boot menu - do this when prompted, and select the USB device from the menu that appears (in the following image, the bootable USB was option 2).
-![bootMenu](http://i.imgur.com/5RsoXOY.png)  
+[bootMenu](http://i.imgur.com/5RsoXOY.png)  
 
 1. The first option on the resulting menu will take you to the live Linux environment to install the operating system. Select it, or wait for the menu to timeout.
 ![grub](http://i.imgur.com/IeRmKBC.png)  

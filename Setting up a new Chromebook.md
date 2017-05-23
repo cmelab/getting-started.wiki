@@ -136,6 +136,8 @@ Now that we have connected to the internet, lets update our system. Hit ```Ctrl-
 sudo apt update
 sudo apt dist-upgrade
 ```
+*If you get messages about configuration files on the system being different from the package maintainer's version, choose to go with the package maintainer's version rather than the local version on the system.*
+
 Then hit ```Y``` to continue.
 
 ### Install Essential Software ###

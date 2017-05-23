@@ -172,7 +172,7 @@ Now in order to read `gsd` files, we need to install a `gsd` plugin for VMD:
 ```
 #Let's make a projects folder to keep source code organized  
 cd ~
-mkdr Projects
+mkdir Projects
 cd Projects/
 git clone https://bitbucket.org/azpanag/gsd-vmd.git
 cd gsd-vmd/

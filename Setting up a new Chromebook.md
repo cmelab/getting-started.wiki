@@ -6,4 +6,6 @@ Please make a selection from the following options to skip to the relevant guide
 
 [[Brand New Chromebook from the Box]]
 
-[[Previously Used Chromebook With GalliumOS]]
+[[Creating a New Chromebook User Profile]]
+
+[[Installing the Frequently-Used Programs for CME-Lab]]

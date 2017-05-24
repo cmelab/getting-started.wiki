@@ -14,7 +14,17 @@ If you already have GalliumOS on your Chromebook - you're in the wrong place! Ch
 
 ##Activate Developer Mode##
 
-1. Follow the instructions to activate Developer Mode on your Chromebook ***LINK***.
+1. Firstly, reboot into Recovery mode by holding down the `Esc` and `Refresh` keys (where `F3` normally is), then quickly pressing the `power` button.
+
+1. Once on the Recovery screen press `Ctrl`+`D`.
+
+1. At the screen saying "To turn OS Verification OFF, press ENTER" press `Enter`.
+
+1. When you see the "OS verification is OFF" screen, press `Ctrl`+`D` (This will need to be done every time the computer is restarted). If you leave the machine on this screen for too long it will beep very loud. Don't worry, you haven't broken anything.
+
+1. You should now be able to log back in.
+
+If these instructions are insufficient, a more in-depth guide on how to enable developer mode can be found at: <https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>
 
 ##Check Developer Mode Works##
 

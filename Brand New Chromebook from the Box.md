@@ -30,7 +30,10 @@ If these instructions are insufficient, a more in-depth guide on how to enable d
 
 EDITOR'S NOTE: In this section, you will use a command that effectively downloads a random script from somewhere online and runs it as a superuser. While the command in this guide is safe to run, be EXTREMELY careful and never run random scripts as a superuser without thoroughly checking what it does first. Malicious code can easily brick your device or completely compromise your security - both of these are very bad.
 
-1. You will now need to create your account. Set up the wifi using Eduroam ***LINK***.
+1. You will now need to create your account. Set up the wifi using Eduroam using your credentials from your home institution (i.e. Username and Password are the ones you use to access your University account).
+    Set up the access settings in the image below (note that different operating systems vary in layout, but it is important to explicitly indicate that no CA certificate is required, and leave the anonymous identity field blank):
+    
+    ![Wifi Settings](http://i.imgur.com/81xDgWU.png)
 
 1. From the ChromeOS desktop, press Ctrl-Alt-T to open a terminal. This will not work if developer mode has not been activated on the device.
 

@@ -1,132 +1,42 @@
-# This machine already has GalliumOS on it, but I don't have an account or the programs I need! #
+# This machine already has GalliumOS on it, but I don't have an account! #
 
+This guide explains how to make an account on the Chromebook you would like to use.
 
+In order to complete this guide, the GalliumOS Linux distribution must already be installed on your device (you should see a GalliumOS splash screen on boot). If you do not see this screen, or there is any other indication that your Chromebook is running ChromeOS instead, please follow the steps at [[Brand New Chromebook from the Box]] in order to install Linux.
 
-## Setting up a New Chromebook ##
+If another cme-lab user has already used your Chromebook, the main, frequently-used programs should be available to you on your account, however if you are the first user of the device, or find some of those programs missing, please check out the guide at [[Installing the Frequently-Used Programs for CME-Lab]] to get set up!
 
-To go from opening the box to running jobs on a cluster follow these steps:
+## Getting your user account set up ##
 
-* Once the device is turned on and open, connect to the wifi and create a user by with a gmail-account (your boisestate.edu account will work).
+This guide will detail the steps required to take a Chromebook with a fresh installation of GalliumOS and turn it into science-doing device!
 
-* Enable developer mode on the Chromebook by:
+1. First, log into the cme-lab account:
+    ```
+    username: cme-lab
+    password: planetexpress
+    ```
 
-1. Boot into Recovery mode by holding down the Esc and Refresh keys (where F3 normally is), then quickly pressing the power button.
+1. Then hit `Ctrl` + `Alt` + `T` to open a new terminal.
 
-2. Once on the Recovery screen press Ctrl+D.
+1. To create the new user, type the following:
+    ```
+    sudo adduser <username>
+    ```
+    Replacing ```<username>``` with the username you wish to use. We recommend something like the first letter of your first name followed by your last name. 
 
-3. When the screen saying "To turn OS Verification OFF, press ENTER" press Enter.
+1. You will then be prompted to create a password and user information. You may leave the information fields blank, as in the example image below:
 
-4. When you see the "OS verification is OFF" screen, press Ctrl+D (This will need to be done every time the computer is restarted).
+    ![New User Example](http://i.imgur.com/bXRYtgj.png)  
 
-For a more in-depth guide on how to enable developer mode, see: <https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>
+1. In order to install software and make other changes to your machine, we will need to add the new user to the ```sudo``` group (super user do).
 
-5. You should now be able to log back in.
+    ```
+    sudo usermod -aG sudo username
+    ```
+1. Now you can log out of the cme-lab account and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 
 
-* Install CiscoAnyConnect
-Navigate to the chrome web store and search for "Cisco AnyConnect".
+1. Now that you are logged in as your new user, it is important to connect to the wifi! It is recommended that you use eduroam whenever you are on campus. If your home institution supports it, you can log in using your university username and password (if you are a Boise State student, your my.boisestate.edu username and password should work). Set the security settings as in the below image:
 
-Follow the in-app instructions for installation. 
+    ![Wifi Settings](http://i.imgur.com/81xDgWU.png)
 
-Once installed, launch the app and click on "Add New Connection".
-Then add the server address as: "bsuvpn-oncampus.boisestate.edu" or "bsuvpn-offcampus.boisestate.edu" depending on if you're on or off campus (Here we assume you have successfully been added to the vpn, if not contact Eric for VPN access).
-The Server Address should be your Boise State account: "user@boisestate.edu", and now save changes.
-
-Once the changes are saved, click on the wifi symbol in the bottom right corner of the screen, on the pop-up menu, click on the VPN option.
-Under the "Cisco AnyConnect" click on "user@boisestate.edu (user)" button.
-
-In the pop-up window, Group should be "bsuvpn", Username should be your username, then under Password put in your Boise State password and press submit.
-Read and Accept the terms of the connection.
-
-* SSH into the cluster
-Open the Chromebook terminal by opening Chrome and pressing: Ctrl+Alt+T while in the Chrome window.
-This should open up a crosh terminal.
-In the crosh terminal type "shell" and the bash shell should start and look something like:
-
-```
-#!bash
-chronos@localhost / $
-```
-within the bash-shell now type:
-```
-#!bash
-$ ssh user@kestrel.boisestate.edu
-```
-for Kestrel (as an example).
-Now put in your password (no characters will show up as you type so don't be alarmed).
-It will give an RSA fingerprint and ask if you want to continue connecting.
-Once connected, you should see a terminal and can now navigate through the normal bash commands.
-
-## Installing Linux Onto the Chromebook  (recommended) ##
-
-Linux can be installed on the Chromebook using a couple different methods. 
-Here we utilize Crouton.
-Complete installation instructions can be found [here](http://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343) or [here](https://www.howtogeek.com/162120/how-to-install-ubuntu-linux-on-your-chromebook-with-crouton/).
-
-A short version is: 
-
-* Download [Crouton](https://goo.gl/fd3zc).
-
-* In Chrombook's bash shell (type Ctrl+Alt+t to open the crosh terminal then type 'shell' to start the bash shell) run the Crouton program in the Downloads directory (assuming that's where you had it save to).
-
-```
-#!bash
-$ sudo sh -e ~/Downloads/crouton -t xfce
-```
-Here we use xfce, but there are other environments if you want to use another.
-
-It will take approximately 15 minutes to install. 
-
-* Start Crouton with the shell command:
-
-```
-#!bash
-$ sudo startxfce4
-```
-which should initialize the Linux environment.
-
-In the Linux environment you should now be able to install the desired programs on your Chromebook.
-
-Note: I (Evan) had issues when trying to use Cisco AnyConnect within the Linux environment. I was able to get around this by connecting to the VPN while in ChromeOS which enabled me to not have to connect to it while in the Linux environment. If you are still having issues try installing the network manager openconnect package while in the Linux environment:
-```
-#!bash
-$ sudo apt-get install network-manager-openconnect
-```
-and see if this resolves the issue.
-
-# GalliumOS #
-
-Installing GalliumOS will be covered in another tutorial.
-
-## Create User Account ##
-
-This guide will detail the steps required to take a Chromebook with a fresh installation of GalliumOS and turn it into science doing device!
-
-First, log into the cme-lab account:
-```
-username: cme-lab
-password: planetexpress
-```
-
-Then hit ```Ctrl-Alt-t``` to open a new terminal.
-Then type
-```
-sudo adduser username
-```
-With ```username``` the username you wish to use. We recommend something like the first letter of your first name followed by your last name. You will then be prompted to create a password and user information. You may leave the information fields blank, see example below:
-![New User Example](http://i.imgur.com/bXRYtgj.png)  
-
-We now need to add the new user to the ```sudo``` group (super user do) so we can temporally use root permissions to make changes to our laptop.
-
-```
-sudo usermod -aG sudo username
-```
-Now we can log out and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 
-
-## Connect to WiFi ##
-
-Now that we are logged in as our new user, the first step is to connect to wifi. If you are a Boise State student, you can use the settings below:
-
-![Wifi Settings](http://i.imgur.com/81xDgWU.png)
-
-
-If you just needed to set up a new user account on a chromebook that has already been setup, you are done! If you are using a "fresh" chromebook, keep reading.
+Your user account has now been created! If Cisco Anyconnect, the lab "dot config files", VMD, or Conda are not installed on your device, then please see the guide at [[Installing the Frequently-Used Programs for CME-Lab]] to set them up.

@@ -33,6 +33,7 @@ This guide will detail the steps required to take a Chromebook with a fresh inst
     ```
     sudo usermod -aG sudo username
     ```
+
 1. Now you can log out of the cme-lab account and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 
 
 1. Now that you are logged in as your new user, it is important to connect to the wifi! It is recommended that you use eduroam whenever you are on campus. If your home institution supports it, you can log in using your university username and password (if you are a Boise State student, your my.boisestate.edu username and password should work). Set the security settings as in the below image:

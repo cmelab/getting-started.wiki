@@ -1,88 +1,69 @@
-## New System Configuration ##
-### Update System ###
+## Installing and Configuring the Frequently-Used Programs for the CME-Lab ##
 
-Now that we have connected to the internet, lets update our system. Hit ```Ctrl-Alt-T``` to open up a terminal and type
+This guide assumes that your Chromebook already has GalliumOS on it (Check the [[Brand New Chromebook from the Box]] guide if not), and that you have your own user account (as outlined in the [[Installing the Frequently-Used Programs for CME-Lab]]).
 
-```
-sudo apt update
-sudo apt dist-upgrade
-```
-*If you get messages about configuration files on the system being different from the package maintainer's version, choose to go with the package maintainer's version rather than the local version on the system.*
+In this guide, you will learn how to perform OS updates, as well as get various important programs set up on your Chromebook.
 
-Then hit ```Y``` to continue.
+### Updating the Operating System ###
 
-### Install Essential Software ###
+System updates are very important. In this section, you will learn how to upgrade the OS with the latest package and security updates.
 
+1. Hit `Ctrl` + `Alt` + `T` to open up a terminal and type:
 
-* Install CiscoAnyConnect
+    ```sudo apt update ```
 
-Navigate to the chrome web store and search for "Cisco AnyConnect".
+    ```sudo apt dist-upgrade```
 
+    In each case, you will have to hit `Y`, `Enter` to continue.
 
+1. If you get messages about configuration files on the system being different from the package maintainer's version, select the package maintainer's version rather than the local version on the system ***IMAGE***.
 
-Follow the in-app instructions for installation. 
+1. In order to install the rest of the programs, some prerequisites must be treated first. The following command can be run to install all of the different bits needed on the machine. As before, you will need to hit `Y` and `Enter` to begin the installation process:
 
-
-
-Once installed, launch the app and click on "Add New Connection".
-
-Then add the server address as: "bsuvpn-oncampus.boisestate.edu" or "bsuvpn-offcampus.boisestate.edu" depending on if you're on or off campus (Here we assume you have successfully been added to the vpn, if not contact Eric for VPN access).
-
-The Server Address should be your Boise State account: "user@boisestate.edu", and now save changes.
+```sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome zlib1g-dev```
 
 
-Once the changes are saved, click on the wifi symbol in the bottom right corner of the screen, on the pop-up menu, click on the VPN option.
+### Setting up the Virtual Private Network (VPN) ###
 
-Under the "Cisco AnyConnect" click on "user@boisestate.edu (user)" button.
+In order to connect to the supercomputing clusters at Boise State (i.e. "Fry", "Kestrel", and "R2") when you are off-campus, or not connected to eduroam, you will need to set up a Virtual Private Network (VPN). To do this, follow the steps below.
 
-In the pop-up window, Group should be "bsuvpn", Username should be your username, then under Password put in your Boise State password and press submit.
+1. Click on the bottom right WiFi glyph
+1. Select edit connections
+1. Then select "Add"
+1. From the drop down list select the CiscoAnyconnect compatible option
+(If the option does not exist, try and run `sudo service network-manager restart` in a terminal)
+1. Name the connection "BSU On Campus"
+1. On the gateway field enter: `bsuvpn-oncampus.boisestate.edu`. The other options can be left as their default values.
+1. Click "Save"
+1. Select "Add"
+1. From the drop down list select the CiscoAnyconnect compatible option
+1. Name the connection "BSU Off Campus"
+1. On the gateway field enter: `bsuvpn-offcampus.boisestate.edu`. The other options can be left as their default values.
+1. Click "Save"
+1. In order to connect to the VPN, select the WiFi glyph in the bottom right, hover over "VPN Connections" and select the appropriate connection (for instance, if on `eduroam` wifi, select "BSU On Campus"). 
+1. You will be prompted for your Boise State username and password. 
+1. Clicking "Login" will complete the process.
 
-Read and Accept the terms of the connection.
+To test that the VPN is working correctly, try logging into your account on Kestrel!
 
-
-
-* SSH into the cluster
-
-Open the Chromebook terminal by opening Chrome and pressing: Ctrl+Alt+T while in the Chrome window.
-This should open up a crosh terminal.
-In the crosh terminal type "shell" and the bash shell should start and look something like:
-
-
-```
-#!bash
-chronos@localhost / $
-```
-
-within the bash-shell now type:
-
-```
-#!bash
-$ ssh user@kestrel.boisestate.edu
-```
-for Kestrel (as an example).
-Now put in your password (no characters will show up as you type so don't be alarmed).
-It will give an RSA fingerprint and ask if you want to continue connecting.
-Once connected, you should see a terminal and can now navigate through the normal bash commands.
+1. Open the terminal if it isn't already, by pressing `Ctrl` + `Alt` + `T`.
+1. Type `ssh <username>@kestrel`, where `<username>` should be replaced with your kestrel account name.
+1. You will be prompted for your Kestrel password (Note that this is probably different to your Boise State password, unless you have changed it yourself!). Note that no characters will show up as you type, so don't be alarmed.
+1. The first time you connect, you will be given an RSA fingerprint and ask if you want to continue connecting. Just type `yes` and hit `Enter`.
+1. Once connected, you should see a terminal and can now navigate through the cluster using the normal bash commands.
+1. Remember to type "exit" and hit `Enter` when done, to return to the local machine!
 
 
-We now need to install some software that we will need for other packages:
+### Installing Visual Molecular Dynamics (VMD) ###
 
-NOTE:Keep adding to this list
-```
-sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome zlib1g-dev
-```
+In the cme-lab, we frequently us VMD to visualize the trajectories from our molecular dynamics simulations.
 
+1. Use the following link to download VMD: [VMD Install](https://drive.google.com/file/d/0BwrDd9rKbqideno1V0tMTFg1bmM/view?usp=sharing).
 
-Now we will install VMD which will be used to visualize simulation trajectories.
-
-Use this link to download VMD:
-
-[VMD Install](https://drive.google.com/file/d/0BwrDd9rKbqideno1V0tMTFg1bmM/view?usp=sharing)
-
-Now we can extract and install VMD:
+1. Extract and install VMD:
 
 ```
-#cd to download location
+# Change directory to the downloads folder
 cd ~/Downloads/
 tar -xf vmd-1.9.3.bin.LINUXAMD64-CUDA8-OptiX4-OSPRay111p1.opengl.tar.gz 
 cd vmd-1.9.3/
@@ -90,7 +71,9 @@ cd vmd-1.9.3/
 cd src/
 sudo make install
 ```
-Now in order to read `gsd` files, we need to install a `gsd` plugin for VMD:
+
+
+In order to read the `gsd` files generated by HOOMD2, an additional `gsd` plugin is also needed:
 
 ```
 #Let's make a projects folder to keep source code organized  
@@ -104,9 +87,13 @@ cmake ..
 make install 
 ```
 
-Now we have a functioning VMD + gsd reader installation.
+VMD and its `gsd` reader are now installed.
 
-We should also setup an ssh key so that we can use it later to log onto clusters and use `git` without having to type in a username and password, just hit enter to accept defaults:
+
+### Generating SSH Keys ###
+
+
+Setting up an ssh key is very useful, as it means that you can log onto clusters and use git without having to type in a username and password. To do so, use the command `ssh-keygen` and keep pressing `Enter` to accept the defaults. Note that it is important to keep the passphrase field empty if you want to avoid typing in passwords!
 
 ```
 ssh-keygen 
@@ -118,40 +105,28 @@ ssh-keygen
 # Your public key has been saved in /home/mhenry/.ssh/id_rsa.pub.
 ```
 
-### Setup VPN ###
+You can copy the data in the `id_rsa.pub` file into the "SSH keys" section of your account settings in Bitbucket to enable password-free git control, or to the `~/.ssh/authorized_keys` file on the cluster in question (you can safely make the `authorized_keys` file if it doesn't exist).
 
-Now we need to setup the VPN:
 
-1. Click on the bottom right WiFi glyph
-2. Select edit connections
-3. Then select "Add"
-4. From the drop down list select the CiscoAnyconnect compatible option
-(If the option does not exist, try and run `sudo service network-manager restart` in a terminal)
-5. Name the connection "BSU On Campus"
-6. On the gateway field enter: `bsuvpn-oncampus.boisestate.edu`
-7. Click "Save"
-8. Select "Add"
-9. From the drop down list select the CiscoAnyconnect compatible option
-10. Name the connection "BSU Off Campus"
-11. On the gateway field enter: `bsuvpn-offcampus.boisestate.edu`
-12. Click "Save"
+### Installing Dot Files ###
 
-Now to connect to the VPN, select the WiFi glyph in the bottom right, hover over "VPN Connections" and select the appropriate connection (`on` or `off` campus, ie, if on `eduroam` select on campus). Then enter in your boisestate username and password and click "Login". You will need to be connected to the VPN to access BSU computational resources.
-
-### Install Dot Files ###
-
-Clone this repo: 
+The cme-lab has a selection of useful, basic configuration files for many of the programs we use (e.g. vmd, vim, matplotlib etc.). You can clone these files onto your own machine to keep up to date with the lab style! You can access these configuration "dot" files by doing the following:
+ 
 ```
 git clone git@bitbucket.org:cmelab/getting-started.git
-# If this command fails, check out this tutorial to add your ssh key to bitbucket
+# Note: This command will fail, unless you have added your ssh key to bitbucket as described above. Either do so, or use the https:// link to clone the repo!
 cd getting-started/config_files/
 make
 ```
-This should copy over all of the dot files to give you some sane defaults. Feel free to play around and customize the dot files. You may have to change some terminal settings since the default terminal doesn't work well with the vim color scheme.
+This should copy over all of the dot files to give you some sane defaults. Feel free to play around and customize the dot files. You may have to change some terminal settings since the default terminal doesn't work well with the vim color scheme. It is recommended that you keep the .matplotlibrc file the same to ensure uniformity between all of the lab's graphs and figures.
 
-### Install Conda ###
+
+### Installing Conda ###
 
 NOTE: We might move this section out if the `conda` installs take up too much room.
+
+Conda is a useful tool that we can use to install packages and programs easily, as well as create virtual environments that allow us to use specific versions of packages when we need them. A full description of conda's utility is beyond the scope of this guide, but the following describes how to get conda set up initially.
+
 
 ```
 cd ~/Downloads/
@@ -164,7 +139,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
 4. Hit `enter`to install conda in default location
 5. Type `yes` to prepend your path with the conda install location
 
-Now that `conda` is installed type `source ~/.bashrc` to start using conda. New terminal windows you open will already have `conda` in your path. To verify that the install worked, see if the output of `which python` looks something like `/home/username/miniconda3/bin/python` 
+In order to use `conda` after installation, you will have to reload your bash profile by typing `source ~/.bashrc`. This is only necessary in terminal windows that were already open before conda was installed - new terminal windows will already have `conda` added correctly to your path variable. To verify that the install worked, see if the output of `which python` looks something like `/home/<username>/miniconda3/bin/python` 
 
 
 TODO:

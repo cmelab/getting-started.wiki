@@ -11,8 +11,12 @@ If another cme-lab user has already used your Chromebook, the main, frequently-u
 This guide will detail the steps required to take a Chromebook with a fresh installation of GalliumOS and turn it into science-doing device!
 
 1. First, log into the cme-lab account:
+
     ```
     username: cme-lab
+    ```
+
+    ```
     password: planetexpress
     ```
 
@@ -24,14 +28,16 @@ This guide will detail the steps required to take a Chromebook with a fresh inst
     ```
     Replacing ```<username>``` with the username you wish to use. We recommend something like the first letter of your first name followed by your last name. 
 
-1. You will then be prompted to create a password and user information. You may leave the information fields blank, as in the example image below:
+1. You will then be asked for the ```[sudo] password for cme-lab```, which is "planetexpress".
+
+1. At the ```Enter new UNIX password``` prompt, create a password for your new account. You may leave the information fields blank, as in the example image below:
 
     ![New User Example](http://i.imgur.com/bXRYtgj.png)  
 
 1. In order to install software and make other changes to your machine, we will need to add the new user to the ```sudo``` group (super user do).
 
     ```
-    sudo usermod -aG sudo username
+    sudo usermod -aG sudo <username>
     ```
 
 1. Now you can log out of the cme-lab account and log back in with our new username and password. To logout, click in the lower left (looks like the aperture science logo) and then the power button in the upper right of the menu. 

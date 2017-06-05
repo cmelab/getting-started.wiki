@@ -12,7 +12,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[HipChat]]
 * [[Jupyter Notebooks]]
 
-## People who are in the lab ##
+## People who are in the lab and have noticed that they should add their name here##
 * Eric Jankowski
 * Mone't Alberts
 * Kendra Noneman 

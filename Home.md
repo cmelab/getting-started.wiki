@@ -1,11 +1,12 @@
 # Welcome to the Jankowski Lab #
 Also known as the Computational Materials Engineering Lab (CMELab), our lab uses statistical mechanics and computer simulations to solve problems for societal good.
 
-## Basic account info ##
-* [[Web accounts]]
-* [[Accounts for computer clusters]]
+## The very beginning ##
+* [[Web accounts]]  <- Do this first!
+* [[Software Carpentry introductions]]  <- Do this second!
+* [[Accounts for computer clusters]] <- Third, but not urgent until you need a big computer.
 
-## Beginning software info ##
+## Software after the very basics ##
 * [[Getting Started With Conda]]
 * [[Setting up a new Chromebook]]
 * [[MD Tutorials]]
@@ -14,6 +15,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[HipChat]]
 * [[Jupyter Notebooks]]
 * [[Wiki Features]] - How to edit pages here
+
 
 ## People who are in the lab and have noticed that they should add their name here##
 * [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski)

@@ -1,3 +1,6 @@
+# Fry #
+Everyone in the lab can access Fry. Email Jason Cook <jasoncook@boisestate.edu> and Dr. Jankowski <ericjankowski@boisestate.edu> if you want access and don't already have it.
+
 # Kestrel #
 Everyone in the lab can access Kestrel.
 

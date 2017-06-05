@@ -18,7 +18,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 
 
 ## People who are in the lab and have noticed that they should add their name here##
-* [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski)
+* [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
 * Mone't Alberts
 * Kendra Noneman 
 * Mike Henry

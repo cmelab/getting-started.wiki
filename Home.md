@@ -28,4 +28,4 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * Matthew Jones
 * Bryton Anderson
 
-[All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/)
+## [All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/) ##

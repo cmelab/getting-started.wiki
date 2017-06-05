@@ -146,3 +146,4 @@ TODO:
 
 * Test if gsd plugin works for other users
 * Maybe change order to install default rc files? I can put them into /etc/skel/
+* Add Avogadro info, or a link out to other medium-frequency programs?

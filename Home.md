@@ -15,7 +15,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[HipChat]]
 * [[Jupyter Notebooks]]
 * [[Wiki Features]] - How to edit pages here
-* [Gigantic list of programming information](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
+* [Gigantic list of programming websites](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
 
 ## People who are in the lab and have noticed that they should add their name here##
 * [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings

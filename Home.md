@@ -6,7 +6,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Software Carpentry introductions]]  <- Do this second!
 * [[Accounts for computer clusters]] <- Third, but not urgent until you need a big computer.
 
-## Software after the very basics ##
+## Software after the very basics - For Simulators ##
 * [[Getting Started With Conda]]
 * [[Setting up a new Chromebook]]
 * [[MD Tutorials]]
@@ -16,6 +16,9 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Jupyter Notebooks]]
 * [[Wiki Features]] - How to edit pages here
 * [Gigantic list of programming websites](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
+
+## Software after the very basics - For the Hardware team ##
+TODO
 
 ## People who are in the lab and have noticed that they should add their name here##
 * [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings

@@ -6,9 +6,14 @@ Now that you've created an SSH key we can use it to log onto a remote cluster.
 ```ssh username@fry```
 
 1. If you sucessfully logged in, log out and run this command (locally) on your computer:
-(LINUX) 
+
+**LINUX**
+
 ```ssh-copy-id username@fry```
-(OSX)
+
+**OSX**
+
 ```cat ~/.ssh/id_rsa.pub | ssh username@fry "umask 077; mkdir -p .ssh ; cat >> .ssh/authorized_keys"```
 
-1. Now you should be able to ```ssh username@fry``` without having to provide a password!
+
+Now you should be able to ```ssh username@fry``` without having to provide a password!

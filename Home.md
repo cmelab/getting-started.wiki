@@ -11,7 +11,6 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Setting up a new Chromebook]]
 * [[MD Tutorials]]
 * [[Setting up a SSH key]]
-* [[C Tutorial]]
 * [[HipChat]]
 * [[Jupyter Notebooks]]
 * [[Wiki Features]] - How to edit pages here

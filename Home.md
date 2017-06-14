@@ -29,6 +29,7 @@ TODO
 * Mitchell Leibowitz
 * Matthew Jones
 * Bryton Anderson
+* John Page
 
 ## [All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/) ##
 

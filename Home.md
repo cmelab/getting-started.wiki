@@ -17,9 +17,9 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [Gigantic list of programming websites](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
 
 ## Software after the very basics - For the Hardware team ##
-TODO
+TODO - This is where John will start adding info about Raspberry Pi's, data logging, his projects.
 
-## People who are in the lab and have noticed that they should add their name here##
+## People who are in the lab and have noticed that they should add their name here ##
 * [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
 * Mone't Alberts
 * Kendra Noneman 
@@ -30,6 +30,17 @@ TODO
 * Matthew Jones
 * Bryton Anderson
 * John Page
+
+## People who are in the lab and have not noticed they should add their names above ##
+Jaime Guevara
+Kyle Miller
+Paul Chery
+Elsie Childress
+Peter Reynolds
+
+## Lab Information and Philosophy ##
+* [[Research]]
+* [[Getting a PhD]]
 
 ## [All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/) ##
 

@@ -30,9 +30,9 @@ TODO - This is where John will start adding info about Raspberry Pi's, data logg
 * Matthew Jones
 * Bryton Anderson
 * John Page
+* Jaime Guevara
 
 ## People who are in the lab and have not noticed they should add their names above ##
-Jaime Guevara
 Kyle Miller
 Paul Chery
 Elsie Childress

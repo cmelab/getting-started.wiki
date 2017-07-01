@@ -25,7 +25,7 @@ TODO - This is where John will start adding info about Raspberry Pi's, data logg
 * Kendra Noneman 
 * Mike Henry
 * Evan Miller
-* Stephen Thomas
+* [Stephen Thomas](https://amburan.github.io/) <- "Hello!"
 * Mitchell Leibowitz
 * Matthew Jones
 * Bryton Anderson

@@ -7,6 +7,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Accounts for computer clusters]] <- Third, but not urgent until you need a big computer.
 
 ## Software after the very basics - For Simulators ##
+* More [python](http://bit.ly/2tBTW7W) - (PDF book download)
 * [[Getting Started With Conda]]
 * [[Setting up a new Chromebook]]
 * [[MD Tutorials]]

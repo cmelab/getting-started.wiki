@@ -27,23 +27,23 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 TODO - This is where John will start adding info about Raspberry Pi's, data logging, his projects.
 
 ## People who are in the lab and have noticed that they should add their name here ##
-* [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
-* Mone't Alberts
-* Kendra Noneman 
-* Mike Henry
-* Evan Miller
-* [Stephen Thomas](https://amburan.github.io/) <- "Hello!"
-* Mitchell Leibowitz
-* Matthew Jones
-* Bryton Anderson
-* John Page
-* Jaime Guevara
+1. [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
+1. Mone't Alberts 
+1. Kendra Noneman 
+1. Mike Henry
+1. Evan Miller
+1. [Stephen Thomas](https://amburan.github.io/) <- "Hello!"
+1. Mitchell Leibowitz
+1. Matthew Jones
+1. Bryton Anderson
+1. John Page
+1. Jaime Guevara
 
 ## People who are in the lab and have not noticed they should add their names above ##
-Kyle Miller
-Paul Chery
-Elsie Childress
-Peter Reynolds
+1. Kyle Miller
+1. Paul Chery
+1. Elsie Childress
+1. Peter Reynolds
 
 ## [All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/) ##
 

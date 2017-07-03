@@ -1,9 +1,13 @@
 # Welcome to the Jankowski Lab #
 Also known as the Computational Materials Engineering Lab (CMELab), our lab uses statistical mechanics and computer simulations to solve problems for societal good. The theme of the lab is *efficiency*.
 
-[[Code of Conduct]] and [[Expectations]]
+## Lab Information and Philosophy ##
+* [[Code of Conduct]] 
+* [[Expectations]]
+* [[Research]]
+* [[Getting a PhD]]
 
-## The very beginning ##
+## In the beginning ##
 * [[Web accounts]]  <- Do this first!
 * [[Software Carpentry introductions]]  <- Do this second!
 * [[Accounts for computer clusters]] <- Third, but not urgent until you need a big computer.
@@ -40,10 +44,6 @@ Kyle Miller
 Paul Chery
 Elsie Childress
 Peter Reynolds
-
-## Lab Information and Philosophy ##
-* [[Research]]
-* [[Getting a PhD]]
 
 ## [All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/) ##
 

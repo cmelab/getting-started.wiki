@@ -26,6 +26,8 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 ## Software after the very basics - For the Hardware team ##
 TODO - This is where John will start adding info about Raspberry Pi's, data logging, his projects.
 
+[Digital LDR with ADC Wiki](https://bitbucket.org/jjpage/raspberry-pi/wiki/Digital%20LDR%20with%20ADC%20Setup)
+
 ## People who are in the lab and have noticed that they should add their name here ##
 1. [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
 1. Mone't Alberts 

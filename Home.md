@@ -25,9 +25,9 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 
 ## Software after the very basics - For the Hardware team ##
 
-* [Digital LDR with ADC](https://bitbucket.org/jjpage/raspberry-pi/wiki/Digital%20LDR%20with%20ADC%20Setup)
-* [Analog LDR](https://bitbucket.org/jjpage/raspberry-pi/wiki/Analog%20LDR)
-* [Flashing LED](https://bitbucket.org/jjpage/raspberry-pi/wiki/Flashing%20LED)
+* [Digital LDR with ADC](https://bitbucket.org/cmelab/raspberry-pi/wiki/Digital%20LDR%20with%20ADC%20Setup)
+* [Analog LDR](https://bitbucket.org/cmelab/raspberry-pi/wiki/Analog%20LDR)
+* [Flashing LED](https://bitbucket.org/cmelab/raspberry-pi/wiki/Flashing%20LED)
 
 ## People who are in the lab and have noticed that they should add their name here ##
 1. [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings

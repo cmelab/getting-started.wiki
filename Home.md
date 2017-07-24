@@ -28,6 +28,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [Digital LDR with ADC](https://bitbucket.org/cmelab/raspberry-pi/wiki/Digital%20LDR%20with%20ADC%20Setup)
 * [Analog LDR](https://bitbucket.org/cmelab/raspberry-pi/wiki/Analog%20LDR)
 * [Flashing LED](https://bitbucket.org/cmelab/raspberry-pi/wiki/Flashing%20LED)
+* [Wifi - Connecting to Eduroam](https://bitbucket.org/cmelab/raspberry-pi/wiki/WiFi%20-%20Connecting%20to%20Eduroam)
 
 ## People who are in the lab and have noticed that they should add their name here ##
 1. [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings

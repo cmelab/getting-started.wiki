@@ -43,9 +43,10 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. John Page
 1. Jaime Guevara
 1. Paul Chery
+1. Kyle Miller <- I like how we are all number one.
 
 ## People who are in the lab and have not noticed they should add their names above ##
-1. Kyle Miller
+
 1. Elsie Childress
 1. Peter Reynolds
 

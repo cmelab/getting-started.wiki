@@ -1,1 +1,1 @@
-* Vincent Greenholt - vmg5091@psu.edu
+* Vincent Greenholt - vmg5091@psu.edu - REU Summer 2016

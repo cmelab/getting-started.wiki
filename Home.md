@@ -30,7 +30,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [Flashing LED](https://bitbucket.org/cmelab/raspberry-pi/wiki/Flashing%20LED)
 * [Wifi - Connecting to Eduroam](https://bitbucket.org/cmelab/raspberry-pi/wiki/WiFi%20-%20Connecting%20to%20Eduroam)
 
-## People who are in the lab and have noticed that they should add their name here ##
+## Active Members who have noticed that they should add their name here ##
 1. [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
 1. Mone't Alberts 
 1. Kendra Noneman 
@@ -45,10 +45,12 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. Paul Chery
 1. Kyle Miller
 
-## People who are in the lab and have not noticed they should add their names above ##
+## Active members who have not noticed they should add their names above ##
 
 1. Elsie Childress
 1. Peter Reynolds
+
+[[Past Members]]
 
 ## [All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/) ##
 

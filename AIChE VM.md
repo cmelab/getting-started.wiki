@@ -9,14 +9,18 @@ For the Hands-On workshop at AIChE, I'm trying to put together a virtual machine
 
 The VirtualBox VM should run some lightweight flavor of linux, and needs the following stuff working:
 
-vim, emacs, git, g++, gfortran, grace, cmake, mpi-default-dev (easy with apt)
-hoomd/signac/freud (easy with miniconda)
-pysimm (https://github.com/polysimtools/pysimm) - has an installer for LAMMPS, which is handy
-lammps (pysimm installer should be is fine)
-gromacs (http://www.gromacs.org/)
-cassandra (https://www3.nd.edu/~ed/research/cassandra.html) 
-Avogadro (https://avogadro.cc/)
-VMD (http://www.ks.uiuc.edu/Research/vmd/)
+* vim, emacs, git, g++, gfortran, grace, cmake, mpi-default-dev (easy with apt)
+
+* hoomd/signac/freud (easy with miniconda)
+
+* pysimm (https://github.com/polysimtools/pysimm) - has an installer for LAMMPS, which is handy
+
+* lammps (pysimm installer should be is fine)
+
+* gromacs (http://www.gromacs.org/)
+* cassandra (https://www3.nd.edu/~ed/research/cassandra.html) 
+* Avogadro (https://avogadro.cc/)
+* VMD (http://www.ks.uiuc.edu/Research/vmd/)
 
 Some observations so far:
 - The VM will likely need 20+ GB of space, but this will depend somewhat on which distro works or works best.

@@ -1,0 +1,1 @@
+Going to try Lubuntu with 2gb of ram and 10gb hdd

@@ -42,8 +42,6 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. Bryton Anderson
 1. John Page
 1. Jaime Guevara
-1. Paul Chery
-1. Kyle Miller
 
 ## Active members who have not noticed they should add their names above ##
 

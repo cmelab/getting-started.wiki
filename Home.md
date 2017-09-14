@@ -47,9 +47,6 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 
 ## Active members who have not noticed they should add their names above ##
 
-1. Elsie Childress
-1. Peter Reynolds
-
 [[Past Members]]
 
 ## [All of the getting-started Wiki Pages](https://bitbucket.org/cmelab/getting-started/wiki/browse/) ##

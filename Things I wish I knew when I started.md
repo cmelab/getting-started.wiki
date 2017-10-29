@@ -8,7 +8,9 @@
 * Sometimes the quickest way to get out of a rut is to take a little break and do something else for a bit.
 
 Philosophy of Michael Shirts (CU Boulder)
+
 From AIChE Presentation on October 29, 2017:
+
 1. You need to look at both pictures and numbers
 2. Always calculate everything two different ways
 3. Physics is your friend

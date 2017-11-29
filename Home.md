@@ -10,7 +10,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 ## In the beginning ##
 * [[Web accounts]]  <- Do this first!
 * [[Software Carpentry introductions]]  <- Do this second!
-* [Compliance Training](https://www.citiprogram.org) Sign in through institution, RCR for Engineering and Physical Sciences
+* [Compliance Training](https://www.citiprogram.org) <- Sign in through institution, RCR for Engineering and Physical Sciences
 * [[Accounts for computer clusters]] <- Not urgent until you need a big computer.
 
 ## Software after the very basics - For Simulators ##

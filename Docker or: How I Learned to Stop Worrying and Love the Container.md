@@ -15,6 +15,9 @@ https://download.docker.com/mac/stable/Docker.dmg
 
 ### Installation ###
 
+# Using Docker #
+
+docker pull frolvlad/alpine-miniconda3
 
 
 ```

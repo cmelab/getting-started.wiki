@@ -12,3 +12,15 @@
 https://download.docker.com/mac/stable/Docker.dmg
 
 ## Linux (labtops) ##
+
+### Installation ###
+
+
+
+```
+#!bash
+
+sudo apt install docker
+sudo usermod -a -G docker $USER 
+```
+Now completely log out (when in doubt, reboot)

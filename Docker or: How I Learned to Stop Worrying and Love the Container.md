@@ -2,4 +2,13 @@
 
 ## OSX ##
 
+[Reference](https://docs.docker.com/docker-for-mac/install/) 
+
+### Preflight Notes ###
+* Docker for Mac requires OS X El Capitan 10.11 or newer macOS
+* VirtualBox prior to version 4.3.30 must NOT be installed (it is incompatible with Docker for Mac). If you have a newer version of VirtualBox installed, it’s fine.
+
+### Installation ### 
+https://download.docker.com/mac/stable/Docker.dmg
+
 ## Linux (labtops) ##

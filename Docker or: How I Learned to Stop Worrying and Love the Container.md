@@ -1,4 +1,4 @@
-### Installing Docker ###
+# Installing Docker #
 
 ## OSX ##
 

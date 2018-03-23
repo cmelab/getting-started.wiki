@@ -15,12 +15,6 @@ https://download.docker.com/mac/stable/Docker.dmg
 
 ### Installation ###
 
-# Using Docker #
-
-#docker pull frolvlad/alpine-miniconda3
-
-docker pull cmelab/tutorials
-docker run -it --rm -p 8888:8888 cmelab/tutorials:latest
 
 ```
 #!bash
@@ -29,3 +23,16 @@ sudo apt install docker
 sudo usermod -a -G docker $USER 
 ```
 Now completely log out (when in doubt, reboot)
+
+
+# Using Docker #
+
+
+```
+#!bash
+
+#docker pull frolvlad/alpine-miniconda3
+
+docker pull cmelab/tutorials
+docker run -it --rm -p 8888:8888 cmelab/tutorials:latest
+```

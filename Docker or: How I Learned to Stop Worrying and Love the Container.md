@@ -17,8 +17,10 @@ https://download.docker.com/mac/stable/Docker.dmg
 
 # Using Docker #
 
-docker pull frolvlad/alpine-miniconda3
+#docker pull frolvlad/alpine-miniconda3
 
+docker pull cmelab/tutorials
+docker run -it --rm -p 8888:8888 cmelab/tutorials:latest
 
 ```
 #!bash

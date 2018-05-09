@@ -3,3 +3,33 @@ This page provides an aggregation of computational skills for roughly three reas
 1. To enumerate the wild and wacky things you can do, built on years of shouting at awful error messages
 1. To centralize the skills we expect of growing computational scientists (so you can see what you *should* know!)
 1. To provide a place to roughly measure your growth as a computational scientist over time
+
+When adding skills here, let's aim to focus on *common* skills or *commonly encountered* tasks. If we hit 10 skills in one category, make the case in your commit message why your replacement is more common than the one you've taken out.
+
+## BASH: Beginner ##
+## BASH: Intermediate ##
+## BASH: Expert ##
+
+## MD: Beginner ##
+## MD: Intermediate ##
+## MD: Expert ##
+
+## python: Beginner ##
+## python: Intermediate ##
+## python: Expert ##
+
+## Stat Mech: Beginner ##
+## Stat Mech: Intermediate ##
+## Stat Mech: Expert ##
+
+## Reading papers: Beginner ##
+## Reading papers: Intermediate ##
+## Reading papers: Expert ##
+
+## Presenting: Beginner ##
+## Presenting: Intermediate ##
+## Presenting: Expert ##
+
+## Writing: Beginner ##
+## Writing: Intermediate ##
+## Writing Expert ##

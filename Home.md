@@ -4,6 +4,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 ## Lab Information and Philosophy ##
 * [[Code of Conduct]] 
 * [[Expectations]]
+    * [[Computational Scientist Skills]]
 * [[Research]]
 * [[Getting a PhD]]
 

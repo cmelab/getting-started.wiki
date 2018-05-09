@@ -35,15 +35,15 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 ## Active Members who have noticed that they should add their name here ##
 1. [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
 1. Mone't Alberts 
-1. Kendra Noneman 
 1. Mike Henry
 1. Evan Miller
 1. [Stephen Thomas](https://amburan.github.io/) <- "Hello!"
-1. Mitchell Leibowitz
 1. Matthew Jones
 1. Bryton Anderson
 1. John Page
 1. Jaime Guevara
+1. Mitchell Leibowitz
+1. Kendra Noneman 
 1. Brady Garringer
 
 ## Active members who have not noticed they should add their names above ##
@@ -55,6 +55,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. Ramon Mendoza
 1. Samantha Chesser
 
+## Active members working elsewhere ##
 
 [[Past Members]]
 

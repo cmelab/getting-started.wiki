@@ -47,6 +47,14 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. Brady Garringer
 
 ## Active members who have not noticed they should add their names above ##
+1. Alex Chaney
+1. Michael Eppel
+1. Rachel Singleton
+1. Mia Klopfenstein
+1. Kylee Lay
+1. Ramon Mendoza
+1. Samantha Chesser
+
 
 [[Past Members]]
 

@@ -7,6 +7,12 @@ This page provides an aggregation of computational skills for roughly three reas
 When adding skills here, let's aim to focus on *common* skills or *commonly encountered* tasks. If we hit 10 skills in one category, make the case in your commit message why your replacement is more common than the one you've taken out.
 
 ## BASH: Beginner ##
+1. Change the ```PS1``` environmental variable to be more useful
+1. Create a new directory
+1. Move a file
+1. Copy a file
+1. Use a glob to move multiple files at once 
+1. Use ```ssh``` to get a shell on another computer
 ## BASH: Intermediate ##
 ## BASH: Expert ##
 

@@ -71,14 +71,23 @@ EDITOR'S NOTE: In this section, you will use a command that effectively download
 
 We will now install the new Firmware that permits an alternative operating system to be installed on the Chromebook.
 
-1. Using the ChromeOS Firmware Utility Script (see above if you've forgotten how to access it), type `3`, `Enter`, `Shift-N`, `Enter` to default boot from the internal storage.
+1. Using the ChromeOS Firmware Utility Script (see above if you've forgotten how to access it), type `1`, `Enter`, `Shift-N`, `Enter` to default boot from the internal storage.
 
-    ![firmware1](https://i.imgur.com/Lf6s80S.png)
-
-1. Hit `y`, `y`, `n` to confirm you know what you are doing and that you don't need to backup the firmware. The firmware will ~5 minutes to download and install.
+    ![firmware1](http://i.imgur.com/BOetEpf.png)
 
 1. After it has completed, press `Enter` again to return to the main menu.
 
+
+
+1. Hit `6`, `y`, and `Enter` to remove the ChromeOS bitmaps that show on boot.
+
+    ![firmware2](http://i.imgur.com/79rQAzW.png)
+
+1. After it has completed, press `Enter` again to return to the main menu.
+
+1. Finally, hit `4`, `Enter`, `1`, `Enter` to set the boot options to short boot delay.
+
+  ![firmware3](http://i.imgur.com/NWzMsVA.png)
 
 ##Create Bootable GalliumOS USB##
 

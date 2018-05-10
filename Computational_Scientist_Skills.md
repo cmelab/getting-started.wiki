@@ -14,9 +14,14 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Use a glob to move multiple files at once 
 1. Use ```ssh``` to get a shell on another computer
 ## BASH: Intermediate ##
+1. Write a loop in a bash script to do _something_ on multiple folders/files
+1. Write a bash script using conditionals
+1. Write a bash script using tests  
 ## BASH: Expert ##
 
 ## MD: Beginner ##
+1. Be able to answer: What are periodic boundary conditions and why are they useful?
+1. Draw the Lennard-Jones (LJ) potential
 ## MD: Intermediate ##
 ## MD: Expert ##
 

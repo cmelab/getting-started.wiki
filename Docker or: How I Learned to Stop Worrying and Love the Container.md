@@ -1,7 +1,11 @@
+# Why Docker #
+
+See this [link](https://towardsdatascience.com/docker-for-data-science-4901f35d7cf9) for a quick primer on why docker is a great tool for doing (data) science. 
+
 # Installing Docker #
 
 ## OSX ##
-
+---------
 [Reference](https://docs.docker.com/docker-for-mac/install/) 
 
 ### Preflight Notes ###
@@ -12,6 +16,7 @@
 https://download.docker.com/mac/stable/Docker.dmg
 
 ## Linux (labtops) ##
+---------------------
 
 ### Installation ###
 
@@ -26,13 +31,12 @@ Now completely log out (when in doubt, reboot)
 
 
 # Using Docker #
+----------------
 
+Docker will automatically download containers for you:
 
 ```
 #!bash
 
-#docker pull frolvlad/alpine-miniconda3
-
-docker pull cmelab/tutorials
-docker run -it --rm -p 8888:8888 cmelab/tutorials:latest
+docker run -itp 8888:8888 cmelab/mbuild:latest jupyter notebook --notebook-dir=/home/ --ip='*' --port=8888 --no-browser --allow-root
 ```

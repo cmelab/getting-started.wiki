@@ -26,21 +26,33 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 ## MD: Expert ##
 
 ## python: Beginner ##
+1. Write a loop
+1. Write a function
+1. Make a plot using matplotlib
 ## python: Intermediate ##
 ## python: Expert ##
 
 ## Stat Mech: Beginner ##
+1. Write down a partition function
 ## Stat Mech: Intermediate ##
+1. Describe different ways to sample thermodynamic equilibrium
 ## Stat Mech: Expert ##
 
 ## Reading papers: Beginner ##
+1. Find relevant papers
+1. Develop a paper reading strategy that works for you 
 ## Reading papers: Intermediate ##
+1. Identify the most import figure in a paper
 ## Reading papers: Expert ##
 
 ## Presenting: Beginner ##
+1. Effectively use entire slide
 ## Presenting: Intermediate ##
+1. Use slide titles to summarize main point/objective of slide
 ## Presenting: Expert ##
+1. Leverage slide layout to enforce content 
 
 ## Writing: Beginner ##
+1. Don't break the chain (write a bit everyday)!
 ## Writing: Intermediate ##
 ## Writing Expert ##

@@ -23,6 +23,8 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Be able to answer: What are periodic boundary conditions and why are they useful?
 1. Draw the Lennard-Jones (LJ) potential
 ## MD: Intermediate ##
+1. Be able to quantify structure of your simulation using a radial distribution function (rdf) of structure factor.
+1. Be able to quantify dynamics of your simulation using a measured diffusivity or some other property that quantifies how much particles move in your system (as a function of temperature).
 ## MD: Expert ##
 
 ## python: Beginner ##

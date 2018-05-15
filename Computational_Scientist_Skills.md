@@ -13,6 +13,10 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Copy a file
 1. Use a glob to move multiple files at once 
 1. Use ```ssh``` to get a shell on another computer
+1. Can check a file's permissions
+1. Can recall <Ctrl-C> and <Ctrl-D> and can occasionally use them correctly to "get a command prompt back."
+1. Can follow directions for setting up ssh keys on another server or bitbucket
+1. Can use ```ls``` and ```cd``` to explore the directory structure of a machine
 
 ## BASH: Intermediate ##
 1. Write a loop in a bash script to do _something_ on multiple folders/files
@@ -20,15 +24,14 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Write a bash script using tests  
 1. Pipes ```history``` to ```grep``` to find that one recent command that they can't remember
 1. Knows to amend their ```PATH```, ```LD_LIBRARY_PATH```, and other environment variables with commands in the appropriate dotfile to make sure the expected executables and libraries are found at runtime
-1. Can use ```which''', ```echo''', and verbose output from an executable to debug unexpected versions of a program running
+1. Can use ```which```, ```echo```, and verbose output from an executable to debug unexpected versions of a program running
 1. Can explain the permissions associated with a file and knows how to look up how to change them.
+1. Can recall and use ```cd -``` to hop back and forth between two directories when doing something that depends on both of them
 
 ## BASH: Expert ##
 1. Can remember, and frequently uses, bang-commands (!), to execute commands with arguments from previous commands
 1. Can remember, and frequently uses, string chopping  (%, #) to help with things like renaming files 
 1. Can recall numerical permissions associated with chmod and recursively apply them to a directory tree
-
-
 
 ## MD: Beginner ##
 1. Be able to answer: What are periodic boundary conditions and why are they useful?
@@ -43,17 +46,23 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 
 ## MD: Expert ##
 1. Explain, with numbers, which snapshots from a simulation trajectory are representative of the equilibrium distribution and how long one must wait between decorrelated snapshots. 
+1. Perform thermodynamic integration with a bias potential
+1. Create a C++ plugin for HOOMD
 
 ## python: Beginner ##
 1. Write a loop
 1. Write a function
 1. Make a plot using matplotlib
+1. Explain the difference between assignment and checking whether two things are the "same"
+1. Explain the difference between running a python interpreter, interactive notebook, and executing a python script
+
 
 ## python: Intermediate ##
 1. Frequently uses the help() command to look up documentation on functions
 1. Can explain differences between integer and floating point encoding of numbers
 1. Can explain *what* went wrong and where it went wrong, based on an error message (but does not necessarily need to know how to fix)
-
+1. Can install "local" python packages and import them in scripts with the appropriate ```PATH``` updates. 
+ 
 
 ## python: Expert ##
 1. Can explain, and utilize differences between, references to and copies of memory in appropriate scenarios
@@ -62,19 +71,24 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 
 
 ## Stat Mech: Beginner ##
-1. Explain what microstates and macrostates are
-1. 
+1. Be able to explain what microstates and macrostates are
+1. Be able to explain what an ensemble of microstates is
 
 
 ## Stat Mech: Intermediate ##
-1. Describe different ways to sample thermodynamic equilibrium
+1. Explain what "equilibrium" is and how to check whether a system is at equilibrium or not.
+1. Explain what "entropy" is
+1. Can write down the partition functions for all ensembles
 
 ## Stat Mech: Expert ##
+1. Modify the acceptance criteria in a Monte Carlo simulation to enable biased trial moves to be attempted
+1. Can recall Maxwell's relations and use them to derive all thermodynamic properties of a system with a specified partition function
 1. 
 
 ## Reading papers: Beginner ##
-1. Find relevant papers
-1. Develop a paper reading strategy that works for you 
+1. Use google scholar and web of science to search for papers on a topic
+1. Use doi or citation information to look up reference from a paper
+1. Articulate the steps you are going through when reading a paper
 
 
 ## Reading papers: Intermediate ##
@@ -82,6 +96,7 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 
 
 ## Reading papers: Expert ##
+1. Be able to articulate what a paper is about based on the abstract and figures, explaining how these inform the methods and measurements you'd expect to see in the paper.
 
 ## Presenting: Beginner ##
 1. Effectively use entire slide
@@ -97,6 +112,7 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 
 ## Writing: Intermediate ##
 1. Can understand and appropriately respond to the concerns from reviewers during a paper's evaluation with a journal (including construction of the easy-to-read reviewer response letter)
+1. Can recall a dozen papers that are fundamental, must-cite papers for a current project
 
 ## Writing Expert ##
 1. Can craft the letter to the editor that accompanies the submission of a paper with an argument of why this paper is the right fit for this journal, and explaining why the six included people are appropriate referees to recommend

@@ -42,6 +42,7 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Be able to quantify structure of your simulation using a radial distribution function (rdf) or structure factor.
 1. Be able to quantify dynamics of your simulation using a measured diffusivity or some other property that quantifies how much particles move in your system (as a function of temperature).
 1. Recall the physical meanings of the two Lennard-Jones parameters, and what the nearest-neighbor distance should be for a particular instance of the LJ potential.
+1. Can explain dimensionless units and perform conversions from time and pressure into "real" units.
 
 
 ## MD: Expert ##

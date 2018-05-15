@@ -19,10 +19,14 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Write a bash script using conditionals
 1. Write a bash script using tests  
 1. Pipes ```history``` to ```grep``` to find that one recent command that they can't remember
+1. Knows to amend their ```PATH```, ```LD_LIBRARY_PATH```, and other environment variables with commands in the appropriate dotfile to make sure the expected executables and libraries are found at runtime
+1. Can use ```which''', ```echo''', and verbose output from an executable to debug unexpected versions of a program running
+1. Can explain the permissions associated with a file and knows how to look up how to change them.
 
 ## BASH: Expert ##
 1. Can remember, and frequently uses, bang-commands (!), to execute commands with arguments from previous commands
 1. Can remember, and frequently uses, string chopping  (%, #) to help with things like renaming files 
+1. Can recall numerical permissions associated with chmod and recursively apply them to a directory tree
 
 
 

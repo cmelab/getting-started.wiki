@@ -18,6 +18,7 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Write a loop in a bash script to do _something_ on multiple folders/files
 1. Write a bash script using conditionals
 1. Write a bash script using tests  
+1. Pipes ```history``` to ```grep``` to find that one recent command that they can't remember
 
 ## BASH: Expert ##
 1. Can remember, and frequently uses, bang-commands (!), to execute commands with arguments from previous commands
@@ -28,39 +29,70 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 ## MD: Beginner ##
 1. Be able to answer: What are periodic boundary conditions and why are they useful?
 1. Draw the Lennard-Jones (LJ) potential
+
+
 ## MD: Intermediate ##
 1. Be able to quantify structure of your simulation using a radial distribution function (rdf) or structure factor.
 1. Be able to quantify dynamics of your simulation using a measured diffusivity or some other property that quantifies how much particles move in your system (as a function of temperature).
+1. Recall the physical meanings of the two Lennard-Jones parameters, and what the nearest-neighbor distance should be for a particular instance of the LJ potential.
+
+
 ## MD: Expert ##
+1. Explain, with numbers, which snapshots from a simulation trajectory are representative of the equilibrium distribution and how long one must wait between decorrelated snapshots. 
 
 ## python: Beginner ##
 1. Write a loop
 1. Write a function
 1. Make a plot using matplotlib
+
 ## python: Intermediate ##
+1. Frequently uses the help() command to look up documentation on functions
+1. Can explain differences between integer and floating point encoding of numbers
+1. Can explain *what* went wrong and where it went wrong, based on an error message (but does not necessarily need to know how to fix)
+
+
 ## python: Expert ##
+1. Can explain, and utilize differences between, references to and copies of memory in appropriate scenarios
+1. Frequently profiles and tests code to understand bottlenecks and ensures correctness
+1. Can call C, C++, fortran, or other code to operate on data structures defined in python
+
 
 ## Stat Mech: Beginner ##
-1. Write down a partition function
+1. Explain what microstates and macrostates are
+1. 
+
+
 ## Stat Mech: Intermediate ##
 1. Describe different ways to sample thermodynamic equilibrium
+
 ## Stat Mech: Expert ##
+1. 
 
 ## Reading papers: Beginner ##
 1. Find relevant papers
 1. Develop a paper reading strategy that works for you 
+
+
 ## Reading papers: Intermediate ##
 1. Identify the most import figure in a paper
+
+
 ## Reading papers: Expert ##
 
 ## Presenting: Beginner ##
 1. Effectively use entire slide
+
 ## Presenting: Intermediate ##
 1. Use slide titles to summarize main point/objective of slide
+
 ## Presenting: Expert ##
 1. Leverage slide layout to enforce content 
 
 ## Writing: Beginner ##
 1. Don't break the chain (write a bit everyday)!
+
 ## Writing: Intermediate ##
+1. Can understand and appropriately respond to the concerns from reviewers during a paper's evaluation with a journal (including construction of the easy-to-read reviewer response letter)
+
 ## Writing Expert ##
+1. Can craft the letter to the editor that accompanies the submission of a paper with an argument of why this paper is the right fit for this journal, and explaining why the six included people are appropriate referees to recommend

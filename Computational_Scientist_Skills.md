@@ -81,6 +81,7 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Explain what "equilibrium" is and how to check whether a system is at equilibrium or not.
 1. Explain what "entropy" is
 1. Can write down the partition functions for all ensembles
+1. Can look at a radial distribution function and explain what state of matter or what kinds of configurations it could have been calculated from
 
 ## Stat Mech: Expert ##
 1. Modify the acceptance criteria in a Monte Carlo simulation to enable biased trial moves to be attempted
@@ -94,7 +95,7 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 
 
 ## Reading papers: Intermediate ##
-1. Identify the most import figure in a paper
+1. Articulate what the figures in a paper are trying to say
 
 
 ## Reading papers: Expert ##

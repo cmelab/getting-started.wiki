@@ -63,6 +63,7 @@ When adding skills here, let's aim to focus on *common* skills or *commonly enco
 1. Can explain differences between integer and floating point encoding of numbers
 1. Can explain *what* went wrong and where it went wrong, based on an error message (but does not necessarily need to know how to fix)
 1. Can install "local" python packages and import them in scripts with the appropriate ```PATH``` updates. 
+1. Can check for consistent indentation throughout a file and convert tabs to (preferably 4) spaces.
  
 
 ## python: Expert ##

@@ -23,3 +23,15 @@ You'll need to make an account at <https://www.xsede.org/>, which will be used t
 Currently, only Blue Waters Fellows can access BlueWaters.
 
 * [Blue Waters User Portal](https://bluewaters.ncsa.illinois.edu/)
+
+# How to access Clusters #
+Type the following command into your command line when trying to login to a cluster. Once you type the command you will be prompted to enter your password.
+
+For Fry:
+ssh username@fry.boisestate.edu
+
+For Kestrel:
+ssh username@kestrel
+
+For R2:
+ssh username@r2.boisestate.edu

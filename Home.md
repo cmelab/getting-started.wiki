@@ -5,6 +5,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Code of Conduct]] 
 * [[Expectations]]
     * [[Computational Scientist Skills]]
+    * [Update meetings](https://etherpad.boisestate.edu/p/cme-1)
 * [[Research]]
 * [[Getting a PhD]]
 

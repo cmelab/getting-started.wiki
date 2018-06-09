@@ -1,6 +1,6 @@
 The chromebooks are super cool, and great for going through our Getting Started guides in this wiki.
 However, after you've run a few larger MD simulations (~1000 particles or more), you'll begin to notice that they aren't the fastest!
-You need more power, and here in the CMELab, we have access to power in absolute spadefulls.
+You need more power, and here in the CMELab, we have access to power in absolute spadefuls.
 The following guide will help you get set up on our main supercomputers, and allow you to hit insane TPSes that will make you feel like nothing short of a molecular dynamics deity.
 
 
@@ -17,7 +17,7 @@ When we run simulations on clusters, we generally spend most of our time interac
 This is a very clever program that:
 * Allocates the resources that we ask for for each job
 * Creates a 'queue' that allows everyone to run jobs in a way that limits the average time we have to wait for a job to run, and is as fair as possible to all users
-* Controls the execution, cancelling, and completion of our jobs
+* Controls the execution, canceling, and completion of our jobs
 * Allows us to get important information from the cluster, such as what nodes are available, and how busy the queue is.
 
 When we log onto our cluster we are dropped into a terminal session on the 'head node'.
@@ -27,7 +27,7 @@ The job scheduler is ordinarily the only thing to interact with the compute node
 
 
 There are many types of job schedulers available, and it is completely up to the system administrator as to which one is installed on the cluster that you are using.
-For our purposes, at the time of writing, the scheduler on Kestrel and Fry is called 'SLURM', and the secheduler on R2 is called 'PBS'.
+For our purposes, at the time of writing, the scheduler on Kestrel and Fry is called 'SLURM', and the scheduler on R2 is called 'PBS'.
 Functionally, these both do the same thing, although the syntaxes are subtly different for both.
 
 
@@ -87,7 +87,7 @@ Fry and Kestrel have two CPUs on each node, each of which has 8 cores.
 If you're running molecular dynamics simulations, the heavy computation is performed by the GPU, so you only need one CPU core to control it (any more would be a waste of resources).
 Depending on how the code you are running is parallelized, it might make sense to change this number to be higher.
 As before, unless you have a good reason, probably don't change it.
-* `#SBATCH --mail-user=<YOUR_EMAIL_ADDRESS>` - You can put your e-mail address here if you like, and then SLURM will e-mail you when your job status changes (for instance when it is queued, when it starts to run, and if it gets cancelled, fails, or succeeds).
+* `#SBATCH --mail-user=<YOUR_EMAIL_ADDRESS>` - You can put your e-mail address here if you like, and then SLURM will e-mail you when your job status changes (for instance when it is queued, when it starts to run, and if it gets canceled, fails, or succeeds).
 If you don't want any e-mail notifications, you can safely delete this line.
 * `#SBATCH --mail-type=All` - You can change this to modify what notification e-mails you get from SLURM.
 If you don't want any e-mails, delete this line too.
@@ -95,8 +95,9 @@ If you don't want any e-mails, delete this line too.
 The maximum value this can take is displayed for each partition when you do `sinfo`.
 When your job has been running for this time, it will terminate (and not cleanly!).
 That means if you set a time limit of 48 hours for your job that takes 49 hours and only creates an output at the end of the job (why did you do that to yourself??), you'll never see that output and the entire runtime will be wasted.
-Always have a rolling output like a HOOMD energy `log` file, or a `gsd` trajectory to avoid disappointment if your job dies, the cluster goes down, or you set the wrong time limit!
-On Kestrel, the maximum `-t` value is infinite, but it's still worth putting in an estimate of how long your job will take, because SLURM uses this value to work out the priorities (a short job takes precedence over a long job, so it will try to slot in a couple of short jobs first before it starts blocking out resources for the long job).
+**Always have a rolling output like a HOOMD energy `log` file, or a `gsd` trajectory to avoid disappointment if your job dies, the cluster goes down, or you set the wrong time limit!**
+On Kestrel, there is no maximum value that `-t` can take, but it's still worth putting in an estimate of how long your job will take.
+This is because SLURM uses this value to work out the priorities (a short job takes precedence over a long job, so it will try to slot in a couple of short jobs first before it starts blocking out resources for the long job).
 * `#SBATCH --gres=gpu:1` - This command asks SLURM for additional resources - namely a single GPU.
 You will want to use this for any molecular dynamics simulation containing more than about 1,000 particles (ballpark figure).
 Below this size, you might find that you get a higher TPS running HOOMD on the CPU (you should experiment to find out!), but as you get to large systems, GPUs are nearly always faster.
@@ -105,7 +106,7 @@ While it might seem like your job will run twice as quickly, in reality you only
 Adding more will require an additional node, and that will massively penalize your TPS, as now communication has to be between nodes, which is much slower than when everything is on the same silicon.
 An exception to this is Fry's `nvlink` partition, which consists of a single node with 4 GPUs attached to it.
 This is unbelievably awesome and we're very lucky to have it.
-* `<SET UP ENVIRONMENT>` and `python <MY_SCRIPT.py` - This collection of lines will be used to set up the environment on the compute node.
+* `<SET UP ENVIRONMENT>` and `python <MY_SCRIPT.py>` - This collection of lines will be used to set up the environment on the compute node.
 Everything after the `#SBATCH` lines is executed by the compute node after the resources have been allocated by SLURM.
 We have to set up the compute node to be ready to execute our code, otherwise it might crash!
 The lines of code here will be very project specific, but a good general rule is that all the code that you need to run your script locally will also be needed here.
@@ -125,5 +126,5 @@ If not, check the log file you set with the `-o` command to see what went wrong,
 # PBS #
 
 
-Coming soon!
+Coming soon&trade!
 

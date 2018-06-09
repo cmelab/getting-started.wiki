@@ -95,14 +95,35 @@ If you don't want any e-mails, delete this line too.
 The maximum value this can take is displayed for each partition when you do `sinfo`.
 When your job has been running for this time, it will terminate (and not cleanly!).
 That means if you set a time limit of 48 hours for your job that takes 49 hours and only creates an output at the end of the job (why did you do that to yourself??), you'll never see that output and the entire runtime will be wasted.
-Always have a rolling output like a HOOMD energy log file, or a gsd trajectory to avoid disappointment if your job dies, the cluster goes down, or you set the wrong time limit!
+Always have a rolling output like a HOOMD energy `log` file, or a `gsd` trajectory to avoid disappointment if your job dies, the cluster goes down, or you set the wrong time limit!
 On Kestrel, the maximum `-t` value is infinite, but it's still worth putting in an estimate of how long your job will take, because SLURM uses this value to work out the priorities (a short job takes precedence over a long job, so it will try to slot in a couple of short jobs first before it starts blocking out resources for the long job).
-
+* `#SBATCH --gres=gpu:1` - This command asks SLURM for additional resources - namely a single GPU.
+You will want to use this for any molecular dynamics simulation containing more than about 1,000 particles (ballpark figure).
+Below this size, you might find that you get a higher TPS running HOOMD on the CPU (you should experiment to find out!), but as you get to large systems, GPUs are nearly always faster.
+You can also ask for multiple GPUs here by increasing the 1 in this line.
+While it might seem like your job will run twice as quickly, in reality you only get a 30% speedup for a second GPU because of the increased communication time across the board.
+Adding more will require an additional node, and that will massively penalize your TPS, as now communication has to be between nodes, which is much slower than when everything is on the same silicon.
+An exception to this is Fry's `nvlink` partition, which consists of a single node with 4 GPUs attached to it.
+This is unbelievably awesome and we're very lucky to have it.
+* `<SET UP ENVIRONMENT>` and `python <MY_SCRIPT.py` - This collection of lines will be used to set up the environment on the compute node.
+Everything after the `#SBATCH` lines is executed by the compute node after the resources have been allocated by SLURM.
+We have to set up the compute node to be ready to execute our code, otherwise it might crash!
+The lines of code here will be very project specific, but a good general rule is that all the code that you need to run your script locally will also be needed here.
+For instance, you may have to change directory to a specific place to run your code.
+Additionally, any conda environments you are using will need to be activated using `source activate <ENV NAME>`, or `conda activate <ENV NAME>` depending on your version of conda.
+You may also need to activate `modules` based on what you are doing.
+`modules` are pretty ubiquitously found on all clusters to sort out various path variables, namespaces, and allow multiple versions of the same program to be installed on the cluster simultaneously.
+You can have a look at what modules are available by typing `module available` or `module av` (or equivalent based on the cluster), which will list the programs installed on the cluster.
+If you are using HOOMD, then you will almost certainly need to activate the HOOMD module (if multiple HOOMD modules are installed, you may have to specify a version. If you have completed the HOOMD tutorials in [[MD Tutorials]], you are probably familiar with HOOMD v2.X or later).
 
 
 Your job can now be submitted to SLURM and run on the cluster by typing `sbatch submit.sh` from the containing directory.
+After submission you should see your job either running or in the queue when you type `squeue`!
+If not, check the log file you set with the `-o` command to see what went wrong, and don't be afraid to ask for help if you can't work out why it didn't work!
+
 
 # PBS #
+
 
 Coming soon!
 

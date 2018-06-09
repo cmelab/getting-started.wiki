@@ -126,5 +126,4 @@ If not, check the log file you set with the `-o` command to see what went wrong,
 # PBS #
 
 
-Coming soon&trade!
-
+Coming soon™!

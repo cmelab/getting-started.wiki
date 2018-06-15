@@ -53,10 +53,10 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. Rachel Singleton
 1. Michael Eppel "Prost!"
 1. Mia Klopfenstein
+1. Samantha Chesser ":)"
+1. Ramon Mendoza
 
 ## Active members who have not noticed they should add their names above ##
-1. Ramon Mendoza
-1. Samantha Chesser
 
 ## Active members working elsewhere ##
 

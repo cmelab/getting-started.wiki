@@ -15,6 +15,7 @@ Also, you'll need accounts on our supercomputing clusters - take a look at [[Acc
 
 When we run simulations on clusters, we generally spend most of our time interacting with the job scheduler.
 This is a very clever program that:
+
 * Allocates the resources that we ask for for each job
 * Creates a 'queue' that allows everyone to run jobs in a way that limits the average time we have to wait for a job to run, and is as fair as possible to all users
 * Controls the execution, canceling, and completion of our jobs

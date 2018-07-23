@@ -6,3 +6,4 @@
 1. Michael Eppel "Prost!" - Research Assistant Summer 2018
 1. Mitchell Leibowitz - Research Assistant 2016--2018, Grad Student at Montana State
 1. [Stephen Thomas](https://amburan.github.io/) <- "Hello!" - PostDoc at University of Tennessee, Knoxville
+1. Brady Garringer - Research Assistant Spring 2018

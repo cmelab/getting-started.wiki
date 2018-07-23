@@ -40,18 +40,15 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. Mone't Alberts 
 1. [Mike Henry](https://henrymike.com)
 1. Evan Miller
-1. [Stephen Thomas](https://amburan.github.io/) <- "Hello!"
 1. Matthew Jones
 1. Bryton Anderson
 1. John Page
 1. Jaime Guevara
-1. Mitchell Leibowitz
 1. Kendra Noneman 
 1. Brady Garringer
 1. Alex Chaney "Howdy!"
 1. Kylee Lay
 1. Rachel Singleton
-1. Michael Eppel "Prost!"
 1. Mia Klopfenstein
 1. Samantha Chesser ":)"
 1. Ramon Mendoza

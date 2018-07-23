@@ -45,7 +45,6 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. John Page
 1. Jaime Guevara
 1. Kendra Noneman 
-1. Brady Garringer
 1. Alex Chaney "Howdy!"
 1. Kylee Lay
 1. Rachel Singleton

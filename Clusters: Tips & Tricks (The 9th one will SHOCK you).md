@@ -16,6 +16,14 @@ Let's record the gotchas and tricks to working with these clusters + some quick 
 
 ## XSTREAM ##
 
+```
+#!bash
+
+$ singularity --version
+2.3.1-dist
+```
+
+
 ## Comet ##
 
 ## Bridges ##

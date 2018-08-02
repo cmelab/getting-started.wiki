@@ -24,6 +24,6 @@ $ singularity --version
 ```
 
 
-## Comet ##
+## [Comet](https://portal.xsede.org/sdsc-comet) ##
 
 ## Bridges ##

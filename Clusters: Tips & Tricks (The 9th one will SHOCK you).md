@@ -22,7 +22,7 @@ Let's record the gotchas and tricks to working with these clusters + some quick 
 $ singularity --version
 2.3.1-dist
 ```
-
+? update singularity?
 
 ## [Comet](https://portal.xsede.org/sdsc-comet) ##
 
@@ -32,6 +32,6 @@ Supports direct SSH login ie
 
 ssh mhenry@comet.sdsc.xsede.org
 ```
-  
+? gpu-dbug  
 
 ## Bridges ##

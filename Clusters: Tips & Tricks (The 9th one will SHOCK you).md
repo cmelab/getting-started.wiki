@@ -33,7 +33,10 @@ Supports direct SSH login ie
 ssh mhenry@comet.sdsc.xsede.org
 ```
 You can setup a ssh key!
-? gpu-dbug  
+
+To show projects/accounts
+`show_accounts -gpu`
+
 
 ## Bridges ##
 

@@ -26,4 +26,12 @@ $ singularity --version
 
 ## [Comet](https://portal.xsede.org/sdsc-comet) ##
 
+Supports direct SSH login ie 
+```
+#!bash
+
+ssh mhenry@comet.sdsc.xsede.org
+```
+  
+
 ## Bridges ##

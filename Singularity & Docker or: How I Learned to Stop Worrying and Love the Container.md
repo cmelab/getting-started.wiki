@@ -40,3 +40,8 @@ Docker will automatically download containers for you:
 
 docker run -itp 8888:8888 cmelab/mbuild:latest jupyter notebook --notebook-dir=/home/ --ip='*' --port=8888 --no-browser --allow-root
 ```
+
+# Why Singularity #
+
+
+singularity pull  shub://mikemhenry/cme-lab-images:hoomd

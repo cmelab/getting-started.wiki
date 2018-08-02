@@ -32,6 +32,11 @@ Supports direct SSH login ie
 
 ssh mhenry@comet.sdsc.xsede.org
 ```
+You can setup a ssh key!
 ? gpu-dbug  
 
 ## Bridges ##
+
+Supports ssh via DUO xsede auth
+
+`ssh -p 2222 mhenry@bridges.psc.xsede.org`

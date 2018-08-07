@@ -7,3 +7,5 @@
 1. Mitchell Leibowitz - Research Assistant 2016--2018, Grad Student at Montana State
 1. [Stephen Thomas](https://amburan.github.io/) <- "Hello!" - PostDoc at University of Tennessee, Knoxville
 1. Brady Garringer - Research Assistant Spring 2018
+1. Samantha Chesser ":)" - REU Summer 2018
+1. Ramon Mendoza - REU Summer 2018

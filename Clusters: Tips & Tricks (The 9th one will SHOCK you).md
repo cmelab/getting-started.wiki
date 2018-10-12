@@ -14,7 +14,7 @@ Let's record the gotchas and tricks to working with these clusters + some quick 
 
 # XSEDE Clusters #
 
-## XSTREAM ## <- He's dead, Jim.
+## XSTREAM  <- He's dead, Jim. ##
 
 ```
 #!bash

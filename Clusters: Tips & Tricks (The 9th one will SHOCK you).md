@@ -14,7 +14,7 @@ Let's record the gotchas and tricks to working with these clusters + some quick 
 
 # XSEDE Clusters #
 
-## XSTREAM ##
+## XSTREAM ## <- He's dead, Jim.
 
 ```
 #!bash
@@ -36,6 +36,11 @@ You can setup a ssh key!
 
 To show projects/accounts
 `show_accounts -gpu`
+
+comet didn't like building the image in the home dir, use this:
+
+`SINGULARITY_TMPDIR=/oasis/scratch/comet/$USER/temp_project singularity pull docker://cmelab/planckton:test`
+
 
 
 ## Bridges ##

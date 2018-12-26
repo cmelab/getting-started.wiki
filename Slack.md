@@ -1,0 +1,1 @@
+Join our slack channel [here](https://cmelabworkspace.slack.com)

@@ -22,7 +22,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[MD Tutorials]]
 * [[Setting up a SSH key]]
 * [[Running jobs on our clusters]]
-* [[HipChat]]
+* [[Slack]]
 * [[Jupyter Notebooks]]
 * [[Wiki Features]] - How to edit pages here
 * [Gigantic list of programming websites](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)

@@ -200,12 +200,12 @@ Unfortunately, using Globus requires some additional setting up for your local m
 
 1. Log in to [globus.org](https://www.globus.org/) by selecting Boise State University as the institution and then logging in using your normal BSU credentials.
 1. You will be met with the file manager - this is how all transfers will be triggered.
-    ![File Manager](https://imgur.com/GZbtLtS)
+    ![File Manager](https://imgur.com/GZbtLtS.png)
 1. Select the "Endpoints" option from the sidebar. Globus Endpoints are the computers we transfer the data between.
 1. You can create a new Endpoint by selecting "Create new endpoint" in the top right of the page.
-    ![Endpoints](https://imgur.com/1yKW0yg)
+    ![Endpoints](https://imgur.com/1yKW0yg.png)
 1. Select "Globus Connect Personal Endpoint" from the options, and follow the on-screen instructions.
-    ![Create Endpoint](https://imgur.com/e97J11x)
+    ![Create Endpoint](https://imgur.com/e97J11x.png)
 1. After your endpoint has been created, and Globus Connect Personal is running on your local machine, you are ready to start file transfers! Simply click the button in the top right that opens up a second panel in the file manager, and select the endpoints and directories that you want to copy between. Note that most clusters will require additional authentication - just follow the onscreen instructions to log into the cluster as you would if sshing for the first time.
     ![Select Endpoints](https://i.imgur.com/SfMFPxK.png)
 1. You can then select the files you want to transfer and the directories to transfer to in the File Manager as shown below. You can set additional transfer options by selecting the "Transfer & Sync Options" button along the bottom (pro tip: the "sync" checkbox acts the same as rsync's `--update` flag), and then hit start whenever you are ready. The transfer job will begin and you can check its progress by selecting "Activity" in the sidebar.

@@ -32,15 +32,15 @@ For our purposes, at the time of writing, the scheduler on Kestrel and Fry is ca
 Functionally, these both do the same thing, although the syntaxes are subtly different for both.
 
 
-# SLURM #
+## SLURM ##
 
 
-## Quick Look ##
+### Quick Look ###
 * To get the node topology, type `sinfo`
 * To get the queue information, type `squeue`
 * An example SLURM submission script is shown below, or is available as a file to copy for your project on `fry:/home/erjank_project/submit_template.sh` 
 
-## Submission Script Anatomy ##
+### Submission Script Anatomy ###
 
 
 Here is a sample submission script for SLURM jobs. The file is saved as a bash shell script `submit.sh`.
@@ -124,7 +124,89 @@ After submission you should see your job either running or in the queue when you
 If not, check the log file you set with the `-o` command to see what went wrong, and don't be afraid to ask for help if you can't work out why it didn't work!
 
 
-# PBS #
+## PBS ##
 
 
 Coming soon™!
+
+
+# Copying files from the cluster #
+
+
+After running our jobs, we generally need to analyse the results!
+Sometimes it is appropriate to first copy the output files (for instance, the .gsd files, the signac-flow workspace, or the MorphCT output directory) to your local machine to perform the analysis.
+There's no hard and fast rule for when to do this.
+If your analysis takes a long time to run and is computationally intensive, then you might be best setting up a submission script as described above and using the cluster's compute nodes to do the analysis.
+Otherwise, if you want to generate and look at figures, explore your morphology in VMD, or use iPython notebooks to visualize your data, then it's probably better to copy the files to your local machine first and do the analysis there.
+(Tech note: If you do choose to run your analysis on the cluster, you can still plot graphs on the cluster using matplotlib; just make sure that you use a non-interactive backend for plotting, which looks something like `import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt`)
+
+
+There are two linux programs that we can use to copy files: `scp` and `rsync`.
+Additionally, if we are using a national cluster through XSEDE or somesuch (for example: comet, bridges), then globus might be a better option (setting up a globus endpoint will be covered below).
+For most intents and purposes, `rsync` is functionally and syntactically the same as `scp`, but it is way more powerful, so that's the one we will focus on here.
+
+## Using rsync ##
+
+### The Basics ###
+
+Rsync (and scp) both have the following syntax that you can use to copy a file or directory from one place (the "source") to another place (the "destination"):
+
+`rsync <source> <destination>`
+
+When copying to and from clusters, it's generally preferred to execute the command on your local machine (i.e. not SSHed into the cluster).
+That way, we can use absolute and relative paths that we are used to (for instance `~/Projects/` on our local machine) as the source/destination, without having to know the IP address of our local machine, and we also know the hostnames of the cluster we are trying to connect to because we use the exact same syntax to SSH.
+
+This is perhaps best demonstrated by an example.
+Let's say Jo Bloggs is trying to copy the file `work.txt` from Fry to the current directory their local machine, and then copy the file `code.py` from their local machine to Fry.
+The commands Jo would use look like this:
+
+`rsync jobloggs@fry.boisestate.edu:~/work.txt ./work.txt`
+`rsync ./code.py jobloggs@fry.boisestate.edu:/scratch/jobloggs/code/`
+
+Hopefully you can see that it would be a lot harder to copy those files if we ran the rsync command from on Fry.
+A cool thing to note is that because we used the `user@hostname:` syntax, rsync knows what the home directory is when it sees the tilde, `~`.
+
+For copying directories, don't forget to use the `-r` (for recursive) flag:
+
+`rsync -r jobloggs@fry.boisestate.edu:/scratch/jobloggs/code /home/jobloggs/Projects/`
+
+
+### Useful flags ###
+
+On its own without any flags, rsync is not super informative, so it can be useful to create an alias for rsync that includes some cool extra features.
+
+`alias rsync="rsync --update --stats --progress"`
+
+The `--progress` flag provides terminal output as each file is copied to see how things are progressing.
+`--stats` provides additional information about how fast the files are being transferred.
+`--update` is a really cool flag that first checks the destination to see if the file already exists.
+If it does, then rsync skips that file and doesn't download it.
+This can be super useful, but sometimes we want to make sure that all files are replaced, so it might be worth leaving this one out of your alias, depending on your use case.
+
+Another cool feature of rsync is the ability to apply filters to your copying.
+For instance, `--include` or `--exclude` can be specified to only copy files that match or do not match a particular pattern.
+As an example, if Jo wanted to transfer the `output_files` directory, while making sure to skip all gsd files, they could use:
+
+`rsync -r --exclude="*.gsd" jobloggs@fry.boisestate.edu:/scratch/jobloggs/outputs ./outputs_from_fry`
+
+That's all for the basics of rsync - be sure to check out `rsync -h` or the man pages for more functionality and in-depth information.
+
+## Using Globus ##
+
+Globus is a really cool way of triggering copy jobs from one machine to another that then run in the background while you do other stuff.
+This is especially useful when transferring a large amount of data (many GBs), or if you want to pause and resume the transfer for whatever reason.
+Additionally, some clusters do not allow direct connections through ssh, so scp or rsync do not work for transferring files to your local machine.
+Unfortunately, using Globus requires some additional setting up for your local machine.
+
+1. Log in to [globus.org](https://www.globus.org/) by selecting Boise State University as the institution and then logging in using your normal BSU credentials.
+1. You will be met with the file manager - this is how all transfers will be triggered.
+    ![File Manager](https://imgur.com/GZbtLtS)
+1. Select the "Endpoints" option from the sidebar. Globus Endpoints are the computers we transfer the data between.
+1. You can create a new Endpoint by selecting "Create new endpoint" in the top right of the page.
+    ![Endpoints](https://imgur.com/1yKW0yg)
+1. Select "Globus Connect Personal Endpoint" from the options, and follow the on-screen instructions.
+    ![Create Endpoint](https://imgur.com/e97J11x)
+1. After your endpoint has been created, and Globus Connect Personal is running on your local machine, you are ready to start file transfers! Simply click the button in the top right that opens up a second panel in the file manager, and select the endpoints and directories that you want to copy between. Note that most clusters will require additional authentication - just follow the onscreen instructions to log into the cluster as you would if sshing for the first time.
+    ![Select Endpoints](https://i.imgur.com/SfMFPxK.png)
+1. You can then select the files you want to transfer and the directories to transfer to in the File Manager as shown below. You can set additional transfer options by selecting the "Transfer & Sync Options" button along the bottom (pro tip: the "sync" checkbox acts the same as rsync's `--update` flag), and then hit start whenever you are ready. The transfer job will begin and you can check its progress by selecting "Activity" in the sidebar.
+    ![Begin Transfer](https://i.imgur.com/2T1QkJt.png)

@@ -189,6 +189,10 @@ As an example, if Jo wanted to transfer the `output_files` directory, while maki
 
 `rsync -r --exclude="*.gsd" jobloggs@fry.boisestate.edu:/scratch/jobloggs/outputs ./outputs_from_fry`
 
+When transfering a large number of files, it can sometimes be useful to use the `--dry-run` option.
+This performs a trial run that enumerates and calculates all of the files to be transferred (outputting their names to the terminal), without actually copying anything.
+Use this to check that your `--include` and `--exclude` filters are picking up the files that you want, before you actually trigger the transfer.
+
 That's all for the basics of rsync - be sure to check out `rsync -h` or the man pages for more functionality and in-depth information.
 
 ## Using Globus ##

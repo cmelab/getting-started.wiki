@@ -11,3 +11,5 @@ Logout of the `cmelab` account and then login to your new account
 ## homebrew
 
 ## vmd
+
+## slack

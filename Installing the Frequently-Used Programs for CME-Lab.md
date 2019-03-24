@@ -81,6 +81,7 @@ cd ~
 mkdir Projects
 cd Projects/
 git clone https://bitbucket.org/azpanag/gsd-vmd.git
+git clone https://github.com/mphoward/gsd-vmd
 cd gsd-vmd/
 mkdir build && cd build
 cmake ..

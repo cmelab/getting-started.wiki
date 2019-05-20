@@ -54,9 +54,8 @@ To test that the VPN is working correctly, try logging into your account on Kest
 1. Remember to type "exit" and hit `Enter` when done, to return to the local machine!
 
 ### Installing Packages Needed to Complete Other Installations ###
-1. sudo apt install build-essential
-2. sudo apt install cmake
-3. sudo apt install git
+
+```sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome zlib1g-dev```
 
 ### Installing Visual Molecular Dynamics (VMD) ###
 

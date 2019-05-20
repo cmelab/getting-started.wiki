@@ -18,6 +18,8 @@ System updates are very important. In this section, you will learn how to upgrad
 
 1. If you get messages about configuration files on the system being different from the package maintainer's version, select the package maintainer's version rather than the local version on the system ***IMAGE***.
 
+### Installing Packages Needed to Complete Other Installations ###
+
 1. In order to install the rest of the programs, some prerequisites must be treated first. The following command can be run to install all of the different bits needed on the machine. As before, you will need to hit `Y` and `Enter` to begin the installation process:
 
 ```sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome zlib1g-dev```
@@ -53,9 +55,7 @@ To test that the VPN is working correctly, try logging into your account on Kest
 1. Once connected, you should see a terminal and can now navigate through the cluster using the normal bash commands.
 1. Remember to type "exit" and hit `Enter` when done, to return to the local machine!
 
-### Installing Packages Needed to Complete Other Installations ###
 
-```sudo apt install build-essential cmake git ssh vim  network-manager-openconnect network-manager-openconnect-gnome zlib1g-dev```
 
 ### Installing Visual Molecular Dynamics (VMD) ###
 

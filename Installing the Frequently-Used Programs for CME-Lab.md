@@ -53,6 +53,10 @@ To test that the VPN is working correctly, try logging into your account on Kest
 1. Once connected, you should see a terminal and can now navigate through the cluster using the normal bash commands.
 1. Remember to type "exit" and hit `Enter` when done, to return to the local machine!
 
+### Installing Packages Needed to Complete Other Installations ###
+1. sudo apt install build-essential
+2. sudo apt install cmake
+3. sudo apt install git
 
 ### Installing Visual Molecular Dynamics (VMD) ###
 
@@ -130,8 +134,15 @@ Conda is a useful tool that we can use to install packages and programs easily, 
 
 ```
 cd ~/Downloads/
+
+Linux:
 wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
+
+MacOS:
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+bash Miniconda3-latest-MacOSX-x86_64.sh
+
 ```
 1. Then hit `enter` to view the license agreement.
 2. Hit `q` to skip reading the license agreement (tldr; BSD 3 clause, crypto might have export restrictions)

@@ -13,8 +13,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Web accounts]]  <- Do this first!
 * [[Software Carpentry introductions]]  <- Do this second!
 * [[Accounts for computer clusters]] <- Not urgent until you need a big computer.
-[Chromebook Checkout](https://docs.google.com/spreadsheets/d/1q09wjk9HKtRtBNhU_heKF84a3awLpIyzw9q8gPIXRqA/edit?usp=sharing)
-
+* [Chromebook Checkout](https://docs.google.com/spreadsheets/d/1q09wjk9HKtRtBNhU_heKF84a3awLpIyzw9q8gPIXRqA/edit?usp=sharing)
 * [[Installing the Frequently-Used Programs for CME-Lab]]
 
 ## Software after the very basics - For Simulators ##

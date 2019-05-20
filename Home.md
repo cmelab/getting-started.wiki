@@ -28,7 +28,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * [[Wiki Features]] - How to edit pages here
 * [Gigantic list of programming websites](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
 * [[How to start a new project]]
-* [[Setting Up an Account on a Mac Labtop]]
+* [[Setting Up an Account on a Mac Laptop]]
 
 ## Software after the very basics - For the Hardware team ##
 

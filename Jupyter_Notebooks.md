@@ -25,6 +25,6 @@ conda install numpy matplotlib
 1. `ssh` onto cluster and `cd` to the location you want to run the notebook
 1. Start the notebook with `jupyter notebook --no-browser --port=8899`
 1. Open another terminal on your local computer and run `ssh -N -L localhost:8899:localhost:8899 user@host`
-1. Copy and paste the link from the output of the `jupyter notebook` you ran in step #2 into a web browser
+1. Copy and paste the link from the output of the `jupyter notebook` you ran in step \#2 into a web browser
 
 You are now running a notebook on the cluster!

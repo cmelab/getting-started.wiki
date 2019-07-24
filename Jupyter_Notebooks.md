@@ -24,7 +24,7 @@ conda install numpy matplotlib
 
 1. `ssh` onto cluster and `cd` to the location you want to run the notebook
 1. Start the notebook with `jupyter notebook --no-browser --port=8899`
-1. Look at the output closely! You may get this `The port 8899 is already in use, trying another port.` If this happens _use the port it chooses in the next step_ instead of `8899` so for example, if your output looked like this
+1. Look at the output closely! You may get this `The port 8899 is already in use, trying another port.` If this happens **use the port it chooses in the next step** instead of `8899` so for example, if your output looked like this
 
 ```
 

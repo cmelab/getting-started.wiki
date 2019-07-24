@@ -20,11 +20,11 @@ conda install numpy matplotlib
 * [Visualize plots using matplotlib](Link URL)
 * [Run HOOMD simulations](Link URL)
 
-## How can I run a notebook on a cluster?
+## How can I run a notebook on a cluster (feel free to fix up the messed up step numbers)?
 
 1. `ssh` onto cluster and `cd` to the location you want to run the notebook
-2. Start the notebook with `jupyter notebook --no-browser --port=8899`
-3. Look at the output closely! You may get this `The port 8899 is already in use, trying another port.` If this happens **use the port it chooses in the next step** instead of `8899` so for example, if your output looked like this
+1. Start the notebook with `jupyter notebook --no-browser --port=8899`
+1. Look at the output closely! You may get this `The port 8899 is already in use, trying another port.` If this happens **use the port it chooses in the next step** instead of `8899` so for example, if your output looked like this
 ```
 [I 14:23:20.400 NotebookApp] The port 8899 is already in use, trying another port.
 [I 14:23:20.403 NotebookApp] Serving notebooks from local directory: /home/nealeellyson
@@ -33,8 +33,8 @@ conda install numpy matplotlib
 ``` 
 you would use port `8900` in the step below, so you would replace `8899` with `8900`.
 
-4. Open another terminal on your local computer and run `ssh -N -L localhost:8899:localhost:8899 user@host` for example: `ssh -N -L localhost:8899:localhost:8899 mikehenry@fry`
-5. Copy and paste the link from the output of the `jupyter notebook` (if you get more than one link, use the one with `localhost` in it) you ran in step two into a web browser
+1. Open another terminal on your local computer and run `ssh -N -L localhost:8899:localhost:8899 user@host` for example: `ssh -N -L localhost:8899:localhost:8899 mikehenry@fry`
+1. Copy and paste the link from the output of the `jupyter notebook` (if you get more than one link, use the one with `localhost` in it) you ran in step two into a web browser
 
 You are now running a notebook on the cluster!
 

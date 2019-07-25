@@ -8,6 +8,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
     * [Daily Update Meetings](https://etherpad.boisestate.edu/p/cme-1)
 * [[Research]]
 * [[Getting a PhD]]
+* [CMELab Pad of Pads](https://etherpad.boisestate.edu/p/cmelab-pad-of-pads)
 
 ## In the beginning ##
 * [[Web accounts]]  <- Do this first!

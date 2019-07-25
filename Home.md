@@ -43,7 +43,9 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. Mone't Alberts 
 1. [Mike Henry](https://henrymike.com)
 1. Evan Miller
+1. Neale Ellyson
 1. [Jenny Fothergill](https://github.com/jennyfothergill)
+1. Chris Jones
 1. Bryton Anderson
 1. John Page
 1. Jaime Guevara

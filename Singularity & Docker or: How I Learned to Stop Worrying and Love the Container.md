@@ -43,5 +43,17 @@ docker run -itp 8888:8888 cmelab/mbuild:latest jupyter notebook --notebook-dir=/
 
 # Why Singularity #
 
+Singularity has support on difference national super computing clusters and allows us to leverage docker in a secure way. 
 
-singularity pull  shub://mikemhenry/cme-lab-images:hoomd
+This isn't meant to be a comprehensive guide but will provide enough information to build a singularity image for plankton. You will need to install docker as a first step. To test, run `docker info`. If you get an error like this `ERROR: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?` you need to start docker. Now `cd` into the docker folder in `plankcton` and run
+
+```
+docker build . -f Dockerfile -t cmelab/planckton:demo 
+```  
+To build the image. This will take awhile (40 minutes on a lower end computer)! We are telling docker to use the `Dockerfile` as the instructions on how to build the image, and we are telling docker to "tag" the image  with `cmelab/planckton:demo`. Tags are a way to stay organized when building docker images. If you want to push this image to a docker image repository (such as [docker hub](https://hub.docker.com/)) then use a tag like `username/planckton:demo`.
+
+Now to create the singularity image we have two options. If the docker image is pushed to a container repository, we can pull the image down like this `singularity pull docker://cmelab/planckton:beta`. Another option is to use the `Singularity.latest` file to build an image. This file tells singularity to create an image from a docker image (which could be from a repository or exist locally)  You will need to edit the image tag on the from line in this file (in this example, it would need to be changed to `From: cmelab/planckton:demo`   
+
+## Notes ##
+
+`singularity pull  shub://mikemhenry/cme-lab-images:hoomd`

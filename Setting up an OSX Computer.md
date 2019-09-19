@@ -18,3 +18,4 @@ If you are having issues with Homebrew or something isn't downloading correctly,
 *`brew install wget`
 
 4. Since git is installed now, clone **cme_utils** and **getting_started** from Bitbucket since they have important settings that we use to run our simulations and code.
+ hhhhhhhhhhhhhh

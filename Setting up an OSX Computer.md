@@ -14,10 +14,17 @@
     * `brew install git`
     * `brew install make`
     * `brew install build-essential`
-    * `brew install rewrap`
+    * `brew install rlwrap`
     * `brew install wget`
 
 * Since git is installed now, clone **cme_utils** and **getting_started** from Bitbucket since they have important settings that we use to run our simulations and code.
+
+* This part is more optional than required but our **getting_started** page has some defaults already set up for your bash_profile, vmdrc (which you will download in a moment) and vimrc and you can follow the below commands to copy them into your own files. 
+    * `cd getting-started/config_files/`
+    * `cp bash_profile ~/.bash_profile`
+    * `source .bash_profile`
+    * `cp vmdrc ~/.vmdrc`
+    * `cp vimrc ~/.vimrc`
 
 * Install [VMD](https://www.ks.uiuc.edu/Research/vmd/)! This allows you to visualize the gsd files we make when running simulations. You will have to make an account to do this. Then, run the following things:
     * `git clone https://github.com/mphoward/gsd-vmd` ([github link](https://github.com/mphoward/gsd-vmd))
@@ -25,3 +32,9 @@
     * `mkdir build && cd build`
     * `cmake ..`
     * `make install`
+
+* Download [MiniConda](https://docs.conda.io/en/latest/miniconda.html) for bash and follow the installation instructions. 
+    * `cd Downloads/`
+    * 
+
+#### **NOTE:** If you haven't used vim before as an editor, you can do a tutorial with the command `vimtutor` which will help you understand how to type in files!

@@ -33,8 +33,10 @@
     * `cmake ..`
     * `make install`
 
-* Download [MiniConda](https://docs.conda.io/en/latest/miniconda.html) for bash and follow the installation instructions. 
+* Download Miniconda! For more extensive instructions, visit the ________ tab in the wiki in the **getting_started** repository. 
     * `cd Downloads/`
-    * 
+    * `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh`
+    * `bash Miniconda3-latest-MacOSX-x86_64.sh`
+    * `conda source`
 
 #### **NOTE:** If you haven't used vim before as an editor, you can do a tutorial with the command `vimtutor` which will help you understand how to type in files!

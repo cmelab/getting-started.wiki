@@ -21,6 +21,7 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 * More [python](http://bit.ly/2tBTW7W) - (PDF book download)
 * [[Getting Started With Conda]]
 * [[Setting up a new Chromebook]]
+* [[Setting up an OSX Computer]]
 * [[MD Tutorials]]
 * [[Setting up a SSH key]]
 * [[Running jobs on our clusters]]

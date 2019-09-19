@@ -1,5 +1,7 @@
 ### **Welcome!!!**
 
+For any questions, programs, or accounts that aren't addressed here, look at the other tabs in the Wiki of the **getting_started** repository. 
+
 * First things first, let's get Python downloaded! To download Python, go to the [Python Website](https://www.python.org/downloads/) and download the newest version for Mac OS X. Follow the instructions on your computer to download it and make sure it exists by either running
     * `python --version` OR
     * `python` (to exit use `exit()`)
@@ -43,5 +45,12 @@
     * `conda install -c mosdef -c omnia mbuild foyer --only-deps`
     * `conda install -c conda-forge -c mosdef -c omnia hoomd jupyter numpy matplotlib freud gsd`
     * `conda install -c conda-forge signac signac-flow`
+
+#### **NOTE:** If you don't want to install all these things for all projects you will be working on, you can create conda environments to reflect what you want each of them to do.
+`conda create --name <new environment name>` --> creates a new environment  
+`conda activate <environment name>` --> puts you in your environment  
+`conda deactivate` --> takes you out of your environment  
+`conda env remove -n <environment name>` --> removes an environment  
+`conda create --name <new environment name> --clone <the one you are cloning>` --> copies one environment into another
 
 #### **NOTE:** If you haven't used vim before as an editor, you can do a tutorial with the command `vimtutor` which will help you understand how to type in files!

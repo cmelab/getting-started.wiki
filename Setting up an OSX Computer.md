@@ -33,10 +33,15 @@
     * `cmake ..`
     * `make install`
 
-* Download Miniconda! For more extensive instructions, visit the ________ tab in the wiki in the **getting_started** repository. 
+* Download Miniconda! For more extensive instructions, visit the **Installing the Frequently-Used Programs for CME-Lab** tab in the wiki of the **getting_started** repository. 
     * `cd Downloads/`
     * `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh`
     * `bash Miniconda3-latest-MacOSX-x86_64.sh`
     * `conda source`
+
+* Now we can install programs with conda! Some of these might be repeats so remove any of them that you don't want to install again.
+    * `conda install -c mosdef -c omnia mbuild foyer --only-deps`
+    * `conda install -c conda-forge -c mosdef -c omnia hoomd jupyter numpy matplotlib freud gsd`
+    * `conda install -c conda-forge signac signac-flow`
 
 #### **NOTE:** If you haven't used vim before as an editor, you can do a tutorial with the command `vimtutor` which will help you understand how to type in files!

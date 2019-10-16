@@ -26,12 +26,10 @@ conda install numpy matplotlib
 1. Start the notebook with `jupyter notebook --no-browser --port=8899`
 1. Look at the output closely! You may get this `The port 8899 is already in use, trying another port.` If this happens **use the port it chooses in the next step** instead of `8899` so for example, if your output looked like this
 
-    ```
-[I 14:23:20.400 NotebookApp] The port 8899 is already in use, trying another port.
-[I 14:23:20.403 NotebookApp] Serving notebooks from local directory: /home/nealeellyson
-[I 14:23:20.403 NotebookApp] The Jupyter Notebook is running at:
-[I 14:23:20.403 NotebookApp] http://localhost:8900/?token=e22d53bbddb431551791de00fb457dcc281bd87145fc80d4
-```
+        [I 14:23:20.400 NotebookApp] The port 8899 is already in use, trying another port.
+        [I 14:23:20.403 NotebookApp] Serving notebooks from local directory: /home/nealeellyson
+        [I 14:23:20.403 NotebookApp] The Jupyter Notebook is running at:
+        [I 14:23:20.403 NotebookApp] http://localhost:8900/?token=e22d53bbddb431551791de00fb457dcc281bd87145fc80d4
 
     notice in the output link the notebook is running on port 8900, so you would use port `8900` in the step below.
 
@@ -44,5 +42,36 @@ You are now running a notebook on the cluster!
 
 ## How can I run a notebook **on a node** on a cluster?
 
-1. `ssh` onto cluster and `cd` to the location you want to run the notebook
-1.
+1. Like before, `ssh` onto cluster and `cd` to the location you want to run the notebook
+1. Check out an interactive bash terminal on a node using `srun -N 1 --pty bash`. Your command prompt should change from something like `[user@cluster_name ~]$` to `[user@node_name ~]$`.
+1. (only if necessary) To prevent jupyter from getting a permissions issue, you may want to unset the `XDG_runtime_dir` using this command: `export XDG_RUNTIME_DIR=""`
+1. On the node, start up a jupyter notebook using `jupyter notebook --no-browser --port=1234`. You should get an output with something like this:
+
+
+        [I 10:52:36.309 LabApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+        [C 10:52:36.314 LabApp] 
+    
+            To access the notebook, open this file in a browser:
+                file:///run/user/1024/jupyter/nbserver-13849-open.html
+            Or copy and paste one of these URLs:
+                http://localhost:1234/?token=79bff5a197239f24ef91dd4a8dfbd1a7d796b1b4999e3da9
+             or http://127.0.0.1:1234/?token=79bff5a197239f24ef91dd4a8dfbd1a7d796b1b4999e3da9
+
+    Copy the web address from that last line, we'll need it for later.
+
+1. Open another terminal on your local computer and run:
+
+    `ssh -L 9999:localhost:9999 USER@CLUSTER ssh -L 9999:localhost:1234 -N USER@NODE`
+
+    replacing `USER`, `CLUSTER`, and `NODE` with your username, the name of the cluster and node you're using. This is opening a tunnel from local to the cluster and from the cluster to the node [more explanation](https://superuser.com/a/97007). Note that the ports in this example, `9999` and `1234`, are completely arbitrary. It is important, however, that the `1234` port in this step be the same as the port used in step 4.
+
+1. In your web browser, paste the web address you copied from the output of step 4, but change the port to the other port you used in step 5. In this example, we would copy
+
+        http://127.0.0.1:1234/?token=79bff5a197239f24ef91dd4a8dfbd1a7d796b1b4999e3da9
+
+    but change it to
+
+        http://127.0.0.1:9999/?token=79bff5a197239f24ef91dd4a8dfbd1a7d796b1b4999e3da9
+                         ^^^^
+
+    in the browser.

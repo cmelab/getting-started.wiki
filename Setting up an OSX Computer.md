@@ -1,6 +1,6 @@
 ### **Welcome!!!**
 
-For any questions, programs, or accounts that aren't addressed here, look at the other tabs in the Wiki of the **getting_started** repository. 
+For any questions, programs, or accounts that aren't addressed here, look at the other tabs in the Wiki of the [**getting_started**](https://bitbucket.org/cmelab/getting-started/wiki/Home) repository. 
 
 * First things first, let's get Python downloaded! To download Python, go to the [Python Website](https://www.python.org/downloads/) and download the newest version for Mac OS X. Follow the instructions on your computer to download it and make sure it exists by either running
     * `python --version` OR
@@ -19,9 +19,9 @@ For any questions, programs, or accounts that aren't addressed here, look at the
     * `brew install rlwrap`
     * `brew install wget`
 
-* Since git is installed now, clone **cme_utils** and **getting_started** from Bitbucket since they have important settings that we use to run our simulations and code.
+* Since git is installed now, clone [**cme_utils**](https://bitbucket.org/cmelab/cme_utils/src/master/) and [**getting_started**](https://bitbucket.org/cmelab/getting-started/src/master/) from Bitbucket since they have important settings that we use to run our simulations and code.
 
-* This part is more optional than required but our **getting_started** page has some defaults already set up for your bash_profile, vmdrc (which you will download in a moment) and vimrc and you can follow the below commands to copy them into your own files. 
+* This part is more optional than required but our [**getting_started config_files**](https://bitbucket.org/cmelab/getting-started/src/master/config_files/) folder has some defaults already set up for your bash_profile, vmdrc (which you will download in a moment), and vimrc and you can follow the below commands to copy them into your own files. 
     * `cd getting-started/config_files/`
     * `cp bash_profile ~/.bash_profile`
     * `source .bash_profile`
@@ -35,7 +35,7 @@ For any questions, programs, or accounts that aren't addressed here, look at the
     * `cmake ..`
     * `make install`
 
-* Download Miniconda! For more extensive instructions, visit the **Installing the Frequently-Used Programs for CME-Lab** tab in the wiki of the **getting_started** repository. 
+* Download Miniconda! For more extensive instructions, visit the **Installing the Frequently-Used Programs for CME-Lab** tab in the wiki of the [**getting_started**](https://bitbucket.org/cmelab/getting-started/src/master/) repository. 
     * `cd Downloads/`
     * `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh`
     * `bash Miniconda3-latest-MacOSX-x86_64.sh`
@@ -46,7 +46,7 @@ For any questions, programs, or accounts that aren't addressed here, look at the
     * `conda install -c conda-forge -c mosdef -c omnia hoomd jupyter numpy matplotlib freud gsd`
     * `conda install -c conda-forge signac signac-flow`
 
-#### **NOTE:** If you don't want to install all these things for all projects you will be working on, you can create conda environments to reflect what you want each of them to do.
+#### **RECOMMENDED:** If you don't want to install all these things for all projects you will be working on, you can create conda environments to reflect what you want each of them to do.
 `conda create --name <new environment name>` --> creates a new environment  
 `conda activate <environment name>` --> puts you in your environment  
 `conda deactivate` --> takes you out of your environment  

@@ -74,4 +74,4 @@ You are now running a notebook on the cluster!
         http://127.0.0.1:9999/?token=79bff5a197239f24ef91dd4a8dfbd1a7d796b1b4999e3da9
                          ^^^^
 
-    in the browser.
+    in the browser. (`^^^^`'s are just to show where the port is in the address.)

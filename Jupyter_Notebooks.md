@@ -63,7 +63,7 @@ You are now running a notebook on the cluster!
 
     `ssh -L 9999:localhost:9999 USER@CLUSTER ssh -L 9999:localhost:1234 -N USER@NODE`
 
-    replacing `USER`, `CLUSTER`, and `NODE` with your username, the name of the cluster and node you're using. This is opening a tunnel from local to the cluster and from the cluster to the node [more explanation](https://superuser.com/a/97007). Note that the ports in this example, `9999` and `1234`, are completely arbitrary. It is important, however, that the `1234` port in this step be the same as the port used in step 4.
+    replacing `USER`, `CLUSTER`, and `NODE` with your username, the name of the cluster and node you're using. This is opening a tunnel from local to the cluster and from the cluster to the node. ([more explanation here](https://superuser.com/a/97007)) Note that the ports in this example, `9999` and `1234`, are completely arbitrary. It is important, however, that the `1234` port in this step be the same as the port used in step 4.
 
 1. In your web browser, paste the web address you copied from the output of step 4, but change the port to the other port you used in step 5. In this example, we would copy
 

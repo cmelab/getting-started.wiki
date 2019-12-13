@@ -10,3 +10,7 @@
 1. Brady Garringer - Research Assistant Spring 2018
 1. Samantha Chesser ":)" - REU Summer 2018
 1. Ramon Mendoza - REU Summer 2018
+1. Evan Miller - Data scientist at Sorenson Communications
+1. John Page
+1. Jaime Guevara
+1. Alex Chaney "Howdy!"

@@ -43,15 +43,11 @@ Also known as the Computational Materials Engineering Lab (CMELab), our lab uses
 1. [Eric Jankowski](https://bitbucket.org/cmelab/getting-started/wiki/Prof.%20Jankowski) <- Schedule meetings
 1. Mone't Alberts 
 1. [Mike Henry](https://henrymike.com)
-1. Evan Miller
 1. Neale Ellyson
 1. [Jenny Fothergill](https://github.com/jennyfothergill)
 1. Chris Jones
 1. Bryton Anderson
-1. John Page
-1. Jaime Guevara
 1. Kendra Noneman 
-1. Alex Chaney "Howdy!"
 1. Kylee Lay
 1. Rachel Singleton
 1. Mia Klopfenstein

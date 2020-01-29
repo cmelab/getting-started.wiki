@@ -28,9 +28,10 @@ For any questions, programs, or accounts that aren't addressed here, look at the
     * `cp vmdrc ~/.vmdrc`
     * `cp vimrc ~/.vimrc`
 
-* Install [VMD](https://www.ks.uiuc.edu/Research/vmd/)! This allows you to visualize the gsd files we make when running simulations. You will have to make an account to do this. Then, run the following things:
+* Install [VMD](https://www.ks.uiuc.edu/Research/vmd/)! (If you're running OSX Catalina, use this [VMD](https://www.ks.uiuc.edu/Research/vmd/mailing_list/vmd-l/31208.html)) This allows you to visualize the gsd files we make when running simulations. You will have to make an account to do this. Then, run the following things:
     * `git clone https://github.com/mphoward/gsd-vmd` ([github link](https://github.com/mphoward/gsd-vmd))
     * `cd gsd-vmd`
+    * **Catalina users only** change line 18 in CMakeLists.txt from `set(CMAKE_OSX_ARCHITECTURES "i386;x86_64" CACHE STRING "Build architectures for OSX" FORCE)` to `set(CMAKE_OSX_ARCHITECTURES "x86_64" CACHE STRING "Build architectures for OSX")`
     * `mkdir build && cd build`
     * `cmake ..`
     * `make install`

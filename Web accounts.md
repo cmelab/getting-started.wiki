@@ -1,7 +1,9 @@
-* <https://bitbucket.org> - This website, where we manage all of our code.
+* <https://bitbucket.org> - A website where we manage our code.
+* <https://github.com/> - Another website where we manage code.
+* <https://gitlab.com/> - Another website where we manage code.
 * <https://www.mendeley.com/> - Where we manage references and reading assignments.
-* <https://www.dropbox.com/> - File sharing for presentations, figures, reports, etc.
-* <https://cmelabworkspace.slack.com/> - Team communication that's integrated into bitbucket.
+* <https://drive.google.com> - Storage for images, large files, etc
+* <https://cmelab.slack.com/> - Team communication that's integrated into bitbucket/github/gitlab.
 
 And if you're going to do supercomputing on XSEDE:
 

@@ -5,5 +5,6 @@
 | Matthew L. Jones  | 0000-0003-2255-6686   | A           |
 | Eric Jankowski    | 0000-0002-3267-1410   | A           |
 | Neale Ellyson     | 0000-0001-5462-3762   | A           |
+| Stephen Thomas    | 0000-0002-8562-2217   | A           |
 
 A: Micron School of Materials Science and Engineering, Boise State University Boise, ID, 83725, USA

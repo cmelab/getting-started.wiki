@@ -1,20 +1,29 @@
-# What is a jupyter notebook?
+# What is a Jupyter notebook?
 
-A jupyter notebook is an open-source browser based application which is a handy tool for writing code interactively. It lets you write code, view results and write up observations about the results all at the same place.
+A Jupyter notebook is an open-source browser based application which is a handy tool for writing code interactively. It lets you write code, view results and write up observations about the results all at the same place.
 
 ## How to install?
 
-The easiest way to install jupyter notebook is to first install a package manager for Python like [anaconda](https://www.continuum.io/downloads) or [miniconda](https://conda.io/miniconda.html)(a minimalistic version of anaconda) and install it.
+The easiest way to install Jupyter notebook is to first install a package manager for Python like [miniconda](https://conda.io/miniconda.html) and follow the instructions at that link install it. Once conda is installed and initialized, you'll see your terminal prompt change from something like:
 ```
-conda install jupyter notebook
+me@mymachine $
+``` 
+to 
+```
+(base) me@mymachine $
+```
+This tells you that your `base` environment is now active. [More on how to set up a conda environment.](https://bitbucket.org/cmelab/getting-started/wiki/Getting%20Started%20With%20Conda)
+Next you can use conda to install Jupyter notebook into your active environment by typing the following into your terminal:
+```
+conda install -c conda-forge notebook
 ```
 
-For most use cases the packages below are also necessary
+Then you can start a Jupyter notebook by typing the following into your terminal:
 ```
-conda install numpy matplotlib
+jupyter notebook
 ```
 
-## What can I do with jupyter notebook?
+## What can I do with Jupyter notebook?
 
 * [Run python code](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
 * [Visualize plots using matplotlib](https://matplotlib.org/gallery/index.html)

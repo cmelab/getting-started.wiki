@@ -4,16 +4,8 @@ A Jupyter notebook is an open-source browser based application which is a handy 
 
 ## How to install?
 
-The easiest way to install Jupyter notebook is to first install a package manager for Python like [miniconda](https://conda.io/miniconda.html) and follow the instructions at that link install it. Once conda is installed and initialized, you'll see your terminal prompt change from something like:
-```
-me@mymachine $
-``` 
-to 
-```
-(base) me@mymachine $
-```
-This tells you that your `base` environment is now active. [More on how to set up a conda environment.](https://bitbucket.org/cmelab/getting-started/wiki/Getting%20Started%20With%20Conda)
-Next you can use conda to install Jupyter notebook into your active environment by typing the following into your terminal:
+The easiest way to install Jupyter notebook is using a package manager for Python like conda. [Conda quickstart guide.](https://bitbucket.org/cmelab/getting-started/wiki/Getting%20Started%20With%20Conda)
+You can use conda to install Jupyter notebook into your active environment by typing the following into your terminal:
 ```
 conda install -c conda-forge notebook
 ```
